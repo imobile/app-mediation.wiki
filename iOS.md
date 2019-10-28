@@ -24,6 +24,7 @@ AdMob管理画面のメディエーションの設定は弊社側で行います
 - [maio(英語)](https://developers.google.com/admob/ios/mediation/maio#step_3_import_the_maio_sdk_and_adapter)
 - [Unity Ads(英語)](https://developers.google.com/admob/ios/mediation/unity#step_3_import_the_unity_ads_sdk_and_adapter)
 - [AppLovin(英語)](https://developers.google.com/admob/ios/mediation/applovin#step_3_import_the_applovin_sdk_and_adapter)
+- [Amazon(英語)](https://github.com/imobile/app-mediation/wiki/Amazon_iOS)
 
 ## 実装
 
