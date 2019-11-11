@@ -15,13 +15,15 @@ You need to add both SDK and the adapters to your project:
 
 #### Handling APS Universal (Fat) Framework
 
+**（※アイモバイル註）以下の作業を行わないとアプリをストアにアップロードすることができません。必ず実施してください。**
+
 APS SDK is a universal (Fat) framework that includes architectures for both the simulator and the device. Apple does not allow you to upload applications that are using the fat framework; so if you are not handling this on your own, please see the following steps.
 
 We have generated a script that will extract our SDK to fit the correct architecture. The script will take care of converting multi-arch frameworks into thin frameworks within an application product.
 
 - Open your Xcode project and under Build Phases, click the plus button at the top left corner.
 - Add “Run Script” to the list.
-- Copy the script from the “Fat2Thin.sh” file provided in the APS project that  you have downloaded.
+- Copy the script from the “Fat2Thin.sh” file provided in the APS project that you have downloaded.
 - Paste this script into the “Run Script” section.
 
 ### 2. Set your application Key
