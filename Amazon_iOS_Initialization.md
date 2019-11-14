@@ -1,6 +1,6 @@
-# SDK Initialization
-
 ※以下の文書はAmazon Publisher Servicesのドキュメントを、Amazonの許諾を得て転載したものです。
+
+# SDK Initialization
 
 ## Import APS SDK
 
