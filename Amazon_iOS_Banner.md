@@ -1,4 +1,4 @@
-※以下の文書はAmazon Publisher Servicesのドキュメントを、Amazonの許諾を得て転載したものです。
+※以下の文書はAmazon Publisher ServicesのドキュメントをAmazonの許諾を得て転載したものです。
 
 # Banner Ads for iOS
 
