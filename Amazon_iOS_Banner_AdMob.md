@@ -57,7 +57,7 @@ To add a banner ad:
 **Note:**
 
 - If the ad request fails, onFailure() will be called with an error object. Here you can make an ad request to your ad mediator.
-- If you have ad slots that auto refresh ads, please refer to [Auto Refresh of Ads](https://github.com/imobile/app-mediation/wiki/Amazon_iOS_Banner_Auto-refresh) documentation.
+- If you have ad slots that auto refresh ads, please refer to [Auto Refresh of Ads](https://github.com/imobile/app-mediation/wiki/Amazon_iOS_Banner_AutoRefresh) documentation. （※アイモバイル註：広告をリフレッシュさせる事で収益性が高まります。推奨秒数45秒～60秒）
 - If you haven’t set up line items in your AdMob account at this point, please refer to Setting up Custom Events in AdMob. （※アイモバイル註：この作業は弊社営業担当が実施します）
 - For testing, use the following test ids:
     - Amazon app key: b478e6a7750d4bcc8d4a4e53c04d6fab
