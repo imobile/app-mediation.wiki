@@ -4,7 +4,7 @@
 
 - [SDK Initialization](https://github.com/imobile/app-mediation/wiki/Amazon_iOS_Initialization)
 - [Banner](https://github.com/imobile/app-mediation/wiki/Amazon_iOS_Banner)
-    - [Google AdMob](https://github.com/imobile/app-mediation/wiki/Amazon_iOS_Banner_AdMob) ※広告をリフレッシュさせる事で収益性が高まります。推奨秒数45秒～60秒。
-    - [Ad Auto-refresh](https://github.com/imobile/app-mediation/wiki/Amazon_iOS_Banner_AutoRefresh)
+    - [Google AdMob](https://github.com/imobile/app-mediation/wiki/Amazon_iOS_Banner_AdMob)
+    - [Ad Auto-refresh](https://github.com/imobile/app-mediation/wiki/Amazon_iOS_Banner_AutoRefresh) ※広告をリフレッシュさせる事で収益性が高まります。推奨秒数45秒～60秒。
 - [Interstitial](https://github.com/imobile/app-mediation/wiki/Amazon_iOS_Interstitial)
     - [Google AdMob](https://github.com/imobile/app-mediation/wiki/Amazon_iOS_Interstitial_AdMob)
