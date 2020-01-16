@@ -17,10 +17,7 @@ AdMobの広告を表示するためには、Googleの広告SDKを導入する必
 ご利用頂くネットワークについては弊社営業担当からご提案させて頂きます。
 AdMob管理画面のメディエーションの設定は弊社側で行います。
 
-- i-mobile
-    - [ダウンロードページ](https://sppartner.i-mobile.co.jp/sdk_download.aspx) よりiOS用のSDKをダウンロードする
-    - `ImobileSdkAds.framework` をプロジェクトに追加する
-    - `libAdapterIMobile.a` をプロジェクトに追加する
+- [i-mobile(英語)](https://developers.google.com/admob/ios/mediation/imobile#step_3_import_the_i-mobile_sdk_and_adapter)
 - [maio(英語)](https://developers.google.com/admob/ios/mediation/maio#step_3_import_the_maio_sdk_and_adapter)
 - [Unity Ads(英語)](https://developers.google.com/admob/ios/mediation/unity#step_3_import_the_unity_ads_sdk_and_adapter)
 - [AppLovin(英語)](https://developers.google.com/admob/ios/mediation/applovin#step_3_import_the_applovin_sdk_and_adapter)
