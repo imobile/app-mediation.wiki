@@ -18,7 +18,8 @@ AdMobの広告を表示するためには、Googleの広告SDKを導入する必
 AdMob管理画面のメディエーションの設定は弊社側で行います。
 
 - i-mobile
-    - [Android](https://github.com/imobile/imp-issue/blob/master/assets/%2328/android.md#%E5%90%84%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%81%AEsdk%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC%E5%B0%8E%E5%85%A5) および [iOS](https://github.com/imobile/imp-issue/blob/master/assets/%2328/ios.md#%E5%90%84%E3%83%8D%E3%83%83%E3%83%88%E3%83%AF%E3%83%BC%E3%82%AF%E3%81%AEsdk%E3%82%A2%E3%83%80%E3%83%97%E3%82%BF%E3%83%BC%E5%B0%8E%E5%85%A5) の手順を参照してください。
+    - [最新版のプラグイン](https://bintray.com/google/mobile-ads-adapters-unity/GoogleMobileAdsIMobileMediation#files) をダウンロードする
+    - 対象のUnityプロジェクトを開いた状態で **Assets > Import Package > Custom Package** を選択し、ダウンロードした **GoogleMobileAdsIMobileMediation.unitypackage** をインポートする
 - [maio(英語)](https://developers.google.com/admob/unity/mediation/maio#step_3_import_the_maio_sdk_and_adapter)
 - [Unity Ads(英語)](https://developers.google.com/admob/unity/mediation/unity#step_3_import_the_unity_sdk_and_adapter)
 - [AppLovin(英語)](https://developers.google.com/admob/unity/mediation/applovin#import)
