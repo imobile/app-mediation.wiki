@@ -1,3 +1,5 @@
+※以下の文書はAmazon Publisher ServicesのドキュメントをAmazonの許諾を得て転載したものです。
+
 # Android SDK initialization
 
 This documentation will outline how to import the APS SDK and set your app id. Please ensure you have completed the first three steps outlined in the [Introduction]() before importing the SDK.
