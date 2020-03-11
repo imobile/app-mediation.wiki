@@ -132,7 +132,7 @@ try {
 
       // Append bid parameters to AdMob request
       @SuppressWarnings("unchecked")
-      AdRequest request = new AdRequest.Builder().addCustomEventExtrasBundle(AmazonCustomBannerEvent.class, bundle).build();
+      AdRequest request = new AdRequest.Builder().addCustomEventExtrasBundle(APSAdMobCustomBannerEvent.class, bundle).build();
 
       // Make request to AdMob
       smartAdView.loadAd(request);
