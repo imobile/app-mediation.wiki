@@ -1,26 +1,81 @@
-※以下の文書はAmazon Publisher ServicesのドキュメントをAmazonの許諾を得て転載したものです。
+# Android SDK initialization
 
-# SDK Initialization
+This documentation will outline how to import the APS SDK and set your app id. Please ensure you have completed the first three steps outlined in the [Introduction]() before importing the SDK.
 
-## Prerequisites
+There are two ways to import the APS SDK:
 
-The APS SDK for Android requires Android 4.4 (KitKat API 19) or later and assumes you have Android Studio or Eclipse installed with Android Development Tools (ADT) Plugin. From SDK version 7.4.2 and onwards, we require Java 8. Familiarity with Android development is also required.
+- [jCenter](#jcenter-recommended): This is our recommended method of importing the APS SDK. [Learn more about jCenter](https://bintray.com/bintray/jcenter)
+- [Manual integration](#manual-integration): The Android SDK is also available to download and import into your Android Studio project.
 
-## 1. Add the APS SDK into your project
+The APS Android SDK requires the following:
 
-- Extract and unzip the DTBAndroidSDK file from the downloaded SDK package.
-- Add DTBAndroidSDK.aar to your app.
-    - File->New->New Module, choose “Import .JAR/.AAR Package” in the pop up dialog
-    - In the new dialog box, find DTBAndroidSDK.aar location and import it
-    - Go to File->Project Structure->app->Dependencies, add the aar file as dependency
+- Android 4.4 (KitKat API 19) or later
+    - If your SDK supports API versions lower than 19, please see required changes to your manifest file in [Step 2](#step-2-add-permissionsactivities-to-android-manifest).
+- Android Studio or Eclipse installed with the Android Development Tools (ADT) Plugin
+- Java 8 or later
+- AndroidX migration
+    - Please refer to the [Android documentation](https://developer.android.com/jetpack/androidx/migrate) to migrate your project to AndroidX.
 
-![mmb_ad_import_sdk](https://user-images.githubusercontent.com/1284776/69129603-0e823880-0af2-11ea-8c06-2927640e8a41.png)
+## Step 1. Import APS SDK
 
-- If you are using AdMob, import APSAdMobAdapter.aar into your project by repeating the steps above.
-- If you’re using Proguard:
-    - First, add the following configuration to your project’s build.gradle file:
+### jCenter (recommended)
 
-```groovy
+Open your project’s `build.gradle` file, and add the following to the `repositories` and `dependencies` objects:
+
+```
+repositories {
+
+    ...
+
+    jcenter()
+}
+```
+
+```
+dependencies {
+
+    ...
+
+    implementation 'com.amazon.android:aps-sdk:8.2.1@aar'
+}
+```
+
+If you’re using AdMob, include the AdMob adapter as a dependency:
+
+```
+dependencies {
+
+    ...
+
+    implementation 'com.amazon.android:aps-sdk:8.2.1@aar'
+    implementation 'com.amazon.android:aps-admob-adapter:1.2.0@aar'
+}
+```
+
+### Manual integration
+
+1. Extract and unzip the `aps-sdk.aar` file from the downloaded SDK package.
+2. Add `aps-sdk.aar` to your app:
+    1. On the **File** menu, click **New**, and then click **New Module**.
+    2. Choose **Import .JAR/.AAR Package** in the pop-up dialogue, and then click **Next**.
+    3. In the new dialogue box, find the `aps-sdk.aar` location and import it.
+    4. On the **File** menu, click **Project Structure**.
+    5. Under **Modules**, click **app**, and then click the **Dependencies** tab.
+    6. Add the `.aar` file as a dependency.
+
+![mmb_ad_import_sdk](https://user-images.githubusercontent.com/1284776/76400858-58a26900-63c4-11ea-8d74-a92a065036e9.png)
+
+### AdMob
+
+If you are using AdMob, import `aps-admob-adapter.aar` into your project by repeating the steps above.
+
+### ProGuard
+
+If you are using ProGuard, complete the following steps:
+
+1. Add the following configuration to your project’s `build.gradle` file:
+
+```
 buildTypes {
   release {
     minifyEnabled true
@@ -29,92 +84,107 @@ buildTypes {
 }
 ```
 
-- Second, add the following line to your project’s proguard-rules.pro file:
+2. Add the following line to your project’s `proguard-rules.pro` file:
 
 ```
 -keep class com.amazon.device.ads.** { *; }
 ```
 
-## 2. Add permissions/activities to Android Manifest
+## Step 2. Add permissions/activities to Android manifest
 
-- Add the following permissions to the Manifest (INTERNET ,  ACCESS_WIFI_STATE and ACCESS_NETWORK_STATE are required)
+The following permissions must be present in your manifest file:
 
-```xml
+```
 <uses-permission android:name="android.permission.INTERNET" />
-<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
-<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
 <uses-permission android:name="android.permission.ACCESS_NETWORK_STATE" />
 <uses-permission android:name="android.permission.ACCESS_WIFI_STATE" />
 ```
 
-If you don’t want geo location targeting, please include the following:
+If you wish to pass geo location information, please include the following permissions in your manifest file:
 
-```xml
-<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" tools:node="remove"/>
-<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" tools:node="remove"/>
+```
+<uses-permission android:name="android.permission.ACCESS_COARSE_LOCATION" />
+<uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
 ```
 
-**+Note:** The minSdkVersion supported is 19. If your minSdkVersion is lower than 19, please make changes to your AndroidManifest.xml:
+For those integrating with AdMob, please add the following under the `<application>` section of your manifest file:
 
-```xml
+```
+<activity android:name="com.amazon.device.ads.DTBInterstitialActivity"/>
+<activity android:name="com.amazon.device.ads.DTBAdActivity"/>
+```
+
+If your minSdkVersion is lower than API 19, please make the following changes:
+
+1. Add the following to your AndroidManifest.xml file:
+
+```
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
             xmlns:tools = "http://schemas.android.com/tools"
             package="com.pbs.sampledtbapp"/>
             <uses-sdk tools:overrideLibrary="com.amazon.device.ads"/>
 ```
 
-## 3. Set your application key
+2. Use the following condition to check the Android version during runtime to invoke APS functionality:
 
-You must set your application key in order to receive ads. This allows APS to track your impressions and clicks, and associate them with your account. You should have your app call the AdRegistration getInstance() method on every app start using the application key:
+```
+if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.KITKAT) {
+    // APS code here
+}
+```
 
-```java
+## Step 3. Set your app id/key
+
+During setup, you generated an APS app id. If you have not done so, please complete step 1 within the APS portal. This app id is associated to your app and allows APS to attribute all applicable impressions. Your app should call the `AdRegistration getInstance()` method on every app start using the app id/key:
+
+```
 AdRegistration.getInstance(APP_KEY, getApplicationContext());
 ```
 
-- Pass MRAID info (required). Choose one depending on your ad server:
+### MRAID
 
-```java
+Please pass MRAID info as part of the SDK initialization. Choose one according to your ad server:
+
+```
 // For Google Ad Manager (Google Play Ads Services version 15.0.0 and above)
 AdRegistration.setMRAIDSupportedVersions(new String[] {"1.0", "2.0", "3.0"});
 AdRegistration.setMRAIDPolicy(MRAIDPolicy.CUSTOM);
 ```
 
-```java
+```
 // For Google Ad Manager (Google Play Ads Services versions below 15.0.0)
 AdRegistration.setMRAIDPolicy(MRAIDPolicy.DFP);
 ```
 
-```java
+```
 // For MoPub
 AdRegistration.setMRAIDPolicy(MRAIDPolicy.MOPUB);
 ```
 
-```java
+```
 // For other ad servers, pass in the MRAID versions your ad server SDK version support
 AdRegistration.setMRAIDSupportedVersions(new String[] {"1.0", "2.0", "3.0"});
 AdRegistration.setMRAIDPolicy(MRAIDPolicy.CUSTOM);
 ```
 
-Please pass in the version number array that your ad server SDK supports.
+### Geo location tracking
 
-- For Geo Location Targeting:
+If your app does not collect geo location, the APS SDK will not receive geo location even if `setUseGeoLocation` is enabled. If your app does collect geo location, your app should call the `AdRegistration.useGeoLocation()` method:
 
-```java
+```
 AdRegistration.useGeoLocation(true);
 ```
 
-If your app does not ask for user geo location, the SDK won’t send it even with useGeoLocation() enabled. If you want to send geo location to us, please add location request code in your app.
+### Logging/testing
 
-- To see the logs in detail:
+To enable SDK logging and test mode, call the below methods. For more information, visit the [Integration Verification]() guide.
 
-```java
+```
 AdRegistration.enableLogging(true);
 ```
 
-- To enable testing mode:
-
-```java
+```
 AdRegistration.enableTesting(true);
 ```
 
-Do not forget to remove enableTesting() in production as the test ads are not eligible for monetization.
+Do not forget to remove **`enableTesting()`** in production as the test ads are not eligible for monetization.
