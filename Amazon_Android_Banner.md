@@ -1,15 +1,16 @@
 ※以下の文書はAmazon Publisher ServicesのドキュメントをAmazonの許諾を得て転載したものです。
 
-# Banner Ads for Android
+# Banner ads for Android
 
-To add banner ads:
+Banner ads appear in either the top or bottom of your app’s layout. They remain on the screen while users are interacting with your app, and can automatically refresh during a session.
 
-- In the Activity, make a request to APS. To do so, create an instance of DTBAdSize, and insert the ad size and the slotUUID.
-- Instantiate DTBAdRequest, and set the size to the DTBAdSize object that you defined.
-- Call loadAd() to request APS for a bid
-- Only a single ad size and slotUUID is supported per bid request.
+Follow these steps to add banner ads:
 
-```java
+1. In the Activity, make a request to APS. To do so, create an instance of `DTBAdSize`, and insert the ad size and the slotUUID.
+2. Instantiate `DTBAdRequest`, and set the size to the `DTBAdSize` object that you defined.
+3. Call `loadAd()` to request APS for a bid. **Only a single ad size and slotUUID is supported per bid request.**
+
+```
 final DTBAdRequest loader = new DTBAdRequest();
 loader.setSizes(new DTBAdSize("Your_Slot_Size", "Your_Slot_UUID"));
 loader.loadAd(new DTBAdCallback() {
