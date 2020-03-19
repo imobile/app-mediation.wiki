@@ -20,7 +20,7 @@ AdMobの広告を表示するにはGoogleの広告SDKを導入する必要があ
 - [maio (英語)](https://developers.google.com/admob/android/mediation/maio#step_3_import_the_maio_sdk_and_adapter)
 - [Unity Ads (英語)](https://developers.google.com/admob/android/mediation/unity#step_3_import_the_unity_ads_sdk_and_adapter)
 - [AppLovin (英語)](https://developers.google.com/admob/android/mediation/applovin#step_3_import_the_applovin_sdk_and_adapter)
-- [Amazon](https://github.com/imobile/app-mediation/wiki/AdMob_Amazon_Android)
+- [Amazon](https://github.com/imobile/app-mediation/wiki/AdMob_Android_Amazon)
 
 ## 実装
 
