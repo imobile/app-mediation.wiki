@@ -52,17 +52,8 @@ AdMob管理画面のメディエーションの設定は弊社側で行います
 - [サンプル(Swift)](https://github.com/googleads/googleads-mobile-ios-examples/tree/master/Swift/admob/RewardedVideoExample)
 - [サンプル(Objective-C)](https://github.com/googleads/googleads-mobile-ios-examples/tree/master/Objective-C/admob/RewardedVideoExample)
 
-## Ad Manager(Adx)からの移行時の注意
+## SKAdNetwork対応
 
-AdMobとAd Manager(Adx)の実装方法には一部で違いがあります。
-お問い合わせの多い点についてまとめましたので、Ad Managerから移行される方はご注意ください。
+iOS 14以降ではSKAdNetworkへの対応が必要になります。
 
-### AdMobには個々のアプリにIDが存在する
-
-Ad Managerでは `Info.plist` に [Ad Managerであることを示す固定値を記載する](https://developers.google.com/ad-manager/mobile-ads-sdk/ios/quick-start#update_your_infoplist) 必要がありました。
-AdMobでは同じ領域に [アプリIDを記載する](https://developers.google.com/admob/ios/quick-start#update_your_infoplist) 必要があります。
-Ad Managerのような固定値ではなく、アプリごとに異なる値になりますのでご注意ください。
-
-### AdMobではSDKの初期化処理が必要になる
-
-AdMobでは広告表示の前に `startWithCompletionHandler:` メソッドを呼び出して、 [SDKを初期化する](https://developers.google.com/admob/ios/quick-start#initialize_mobile_ads) 必要があります。
+- [SKAdNetwork対応](https://github.com/imobile/app-mediation/wiki/iOS_SKAdNetwork)
