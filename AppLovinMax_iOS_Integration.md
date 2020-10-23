@@ -9,7 +9,21 @@
 Add the following line to your Podfile.
 
 ```
-pod 'AppLovinSDK'
+# Sources
+source 'https://github.com/CocoaPods/Specs.git'
+
+# Settings
+use_frameworks!
+inhibit_all_warnings!
+# Pods
+target 'YOUR_PROJECT_NAME' do
+    pod 'AppLovinSDK'
+    pod 'AppLovinMediationByteDanceAdapter'    # Pangleを利用しない場合は削除
+    pod 'AppLovinMediationGoogleAdapter'       # AdMobを利用しない場合は削除
+    pod 'AppLovinMediationMaioAdapter'         # maioを利用しない場合は削除
+    pod 'AppLovinMediationNendAdapter'         # nendを利用しない場合は削除
+    pod 'AppLovinMediationUnityAdsAdapter'     # Unity Adsを利用しない場合は削除
+end
 ```
 
 Run the following on the command line.
