@@ -140,6 +140,8 @@ if ( [self.interstitialAd isReady] )
 ```
 
 ```swift
+// Swift
+
 if interstitialAd.isReady
 {
     interstitialAd.show()
