@@ -26,8 +26,10 @@ Please make sure to call all AppLovin MAX APIs on the Unity main thread.
 
 ## Integration Manager
 
+**※ AppLovin MAXと共に配信するネットワークについては弊社担当営業よりご提案させていただきます。**
+
 1. メニューバーのAppLovin > Integration Managerを選択します
-2. 表示されたダイアログのMediated Networksからmaio 、Pangle、UnityのInstallボタンをクリックします
+2. 表示されたダイアログのMediated Networksから配信するネットワークのInstallボタンをクリックします
 3. AppLovin Quality ServiceのAppLovin SDK Keyの欄に弊社営業からご連絡したSDK Keyを入力します
 
 ## Initialize the SDK
