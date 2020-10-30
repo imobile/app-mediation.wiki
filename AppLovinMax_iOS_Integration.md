@@ -8,6 +8,8 @@
 
 Add the following line to your Podfile.
 
+**※ AppLovin MAXと共に配信するネットワークについては弊社担当営業よりご提案させていただきます。**
+
 ```
 # Sources
 source 'https://github.com/CocoaPods/Specs.git'
