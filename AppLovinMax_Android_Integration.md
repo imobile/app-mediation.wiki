@@ -6,6 +6,8 @@
 
 ### Gradle (Recommended)
 
+**※ AppLovin MAXと共に配信するネットワークについては弊社担当営業よりご提案させていただきます。**
+
 ```groovy
 // Repos
 repositories {
