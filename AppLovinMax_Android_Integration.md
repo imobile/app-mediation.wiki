@@ -11,7 +11,8 @@
 ```groovy
 // Repos
 repositories {
-    maven { url "https://imobile-maio.github.io/maven" }                 // maioを利用しない場合は削除
+    maven { url "https://imobile-maio.github.io/maven" }                    // maioを利用しない場合は削除
+    maven { url "http://fan-adn.github.io/nendSDK-Android-lib/library" }    // nendを利用しない場合は削除
     maven { url "https://applovin.bintray.com/Android-Adapter-SDKs" }
 }
 
