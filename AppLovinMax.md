@@ -25,6 +25,7 @@
     - [リワード](https://github.com/imobile/app-mediation/wiki/AppLovinMax_iOS_RewardedAds)
 
 - [SKAdNetworkID一覧](https://github.com/imobile/app-mediation/wiki/AppLovinMax_iOS_SKAdNetwork)
+- [SDK収集データ一覧](https://github.com/imobile/app-mediation/wiki/AppLovinMax_iOS_CollectedData)
 
 ## Unity
 
