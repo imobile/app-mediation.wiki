@@ -1,162 +1,41 @@
-# SKAdNetwork
+# SKAdNetworkID一覧
 
-iOS 14のリリースに伴い、収益の低下を最小限に抑えるために以下の `SKAdNetworkIdentifiers` をアプリの `Info.plist` に追加してください。（※ [参考ページ](https://developer.apple.com/documentation/storekit/skadnetwork/configuring_the_participating_apps?language=objc)）
+弊社から提供しているネットワークのSKAdNetworkID一覧です。導入されているネットワークのSKAdNetworkIDをアプリの `info.plist` に追加してください。
 
-```
-<array>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>ludvb6z3bs.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>4FZDC2EVR5.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>2U9PT9HC89.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>WZMMZ9FP6W.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>t38b2kh725.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>9T245VHMPL.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>7UG5ZH24HU.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>M8DBW4SV7C.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>mlmmfzh3r3.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>TL55SBB4FM.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>KBD757YWX3.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>F38H382JLK.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>YCLNXRL5PM.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>hs6bdukanm.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>av6w8kgt66.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>8s468mfl3y.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>prcb7njmu6.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>4468km3ulz.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>9RD848Q2BZ.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>4DZT52R2T5.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>bvpn9ufa9b.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>GLQZH8VGBY.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>M8DBW4SV7C.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>4PFYVQ9L8R.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>424M5254LK.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>c6k4g5qg8m.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>t38b2kh725.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>ppxm28t8ap.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>f73kdq92p3.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>238da6jt44.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>22mmun2rn5.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>KBD757YWX3.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>zmvfpc5aq8.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>cstr6suwn9.skadnetwork</string>
-    </dict>
-    <dict>
-        <key>SKAdNetworkIdentifier</key>
-        <string>V4NXQHLYQP.skadnetwork</string>
-    </dict>
-</array>
-```
+記述方法については、下記ページの "Configure a Source App" の項をご参照ください。
 
-上記のIDは弊社から提供しているアドネットワーク全てのIDをまとめております。すでに設定されているIDがある場合は重複しないようにご設定ください。
+https://developer.apple.com/documentation/storekit/skadnetwork/configuring_the_participating_apps
 
-以下が各ネットワークがSKAdNetworkに対応したSDKのバージョンになります。 `Info.plist` の設定と合わせてアダプタやSDKのバージョンアップもお願いいたします。
+## i-mobile / maio （SKAdNetwork対応SDK： i-mobile、maioともに現在準備中）
 
-|   | SDK | AdMobメディエーションアダプタ |
-| -- | -- | -- |
-| AdMob | 7.64.0以上 |   |
-| Applovin | 6.13.4以上 | [6.13.4.0](https://developers.google.com/admob/ios/mediation/applovin?hl=ja#version-6.13.4.0) |
-| Unity | 3.4.8以上 | [3.4.8.0](https://developers.google.com/admob/ios/mediation/unity?hl=ja#version-3.4.8.0_1) |
-| i-mobile | 確認中 | 確認中 |
-| maio | 確認中 | 確認中 |
-| nend | 確認中 | 確認中 |
-| Amazon | 確認中 | 確認中 |
+[i-mobile_maio_SKAdNetwork.txt](https://github.com/imobile/app-mediation/files/5640202/i-mobile_maio_SKAdNetwork.txt)
+
+## AdMob （SKAdNetwork対応SDK： 7.64.0以上）
+
+https://developers.google.com/admob/ios/ios14#skadnetwork
+
+## AppLovin （SKAdNetwork対応SDK： 6.13.4以上）
+
+[AppLovin_SKAdNetwork.txt](https://github.com/imobile/app-mediation/files/5640217/AppLovin_SKAdNetwork.txt)
+
+## nend （SKAdNetwork対応SDK： 7.0.0以上）
+
+[nend_SKAdNetwork.txt](https://github.com/imobile/app-mediation/files/5640218/nend_SKAdNetwork.txt)
+
+## Unity （SKAdNetwork対応SDK： 3.5.1以上）
+
+[Unity_SKAdNetwork.txt](https://github.com/imobile/app-mediation/files/5640219/Unity_SKAdNetwork.txt)
+
+## Pangle （SKAdNetwork対応SDK： 3.2.5.1以上）
+
+[Pangle_SKAdNetwork.txt](https://github.com/imobile/app-mediation/files/5640221/Pangle_SKAdNetwork.txt)
+
+## Amazon TAM （SKAdNetwork対応SDK： 3.4.0以上）
+
+[AmazonTAM_SKAdNetwork.txt](https://github.com/imobile/app-mediation/files/5640224/AmazonTAM_SKAdNetwork.txt)
+
+## 注意
+
+- リストは配信事業者のIDが増えるたびに更新されます。
+- ネットワークによっては複数のデマンドと連携している為、IDが複数あります。その場合、全てのIDを設定してください。
+- 実装頂くSDKは最新バージョンを推奨します。
