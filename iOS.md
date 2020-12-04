@@ -57,3 +57,7 @@ AdMob管理画面のメディエーションの設定は弊社側で行います
 iOS 14以降ではSKAdNetworkへの対応が必要になります。
 
 - [SKAdNetwork対応](https://github.com/imobile/app-mediation/wiki/iOS_SKAdNetwork)
+
+## SDK収集データ一覧
+
+- [SDK収集データ一覧](https://github.com/imobile/app-mediation/wiki/iOS_CollectedData)
