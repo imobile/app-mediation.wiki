@@ -24,6 +24,8 @@
     - [インタースティシャル](https://github.com/imobile/app-mediation/wiki/AppLovinMax_iOS_Interstitials)
     - [リワード](https://github.com/imobile/app-mediation/wiki/AppLovinMax_iOS_RewardedAds)
 
+- [SKAdNetworkID一覧](https://github.com/imobile/app-mediation/wiki/AppLovinMax_iOS_SKAdNetwork)
+
 ## Unity
 
 1. [初期設定](https://github.com/imobile/app-mediation/wiki/AppLovinMax_Unity_Integration) を行ってください。
