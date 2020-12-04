@@ -31,4 +31,6 @@ https://unityads.unity3d.com/help/ios/apple-privacy-survey
 
 ## Pangle
 
-準備中
+https://www.pangleglobal.com/help/doc/5fc45f521ee5c2001d3f100e
+
+※言語を "English" にしてご確認ください。
