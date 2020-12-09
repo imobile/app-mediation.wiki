@@ -18,7 +18,7 @@ https://github.com/imobile-maio/maio-iOS-SDK#%E5%8F%8E%E9%9B%86%E3%81%97%E3%81%A
 
 ## AdMob
 
-https://support.google.com/admob/answer/7665968
+https://developers.google.com/admob/ios/data-disclosure?hl=ja
 
 ## nend
 
@@ -32,6 +32,4 @@ https://unityads.unity3d.com/help/ios/apple-privacy-survey
 
 ## Pangle
 
-https://www.pangleglobal.com/help/doc/5fc45f521ee5c2001d3f100e
-
-※言語を "English" にしてご確認ください。
+https://www.pangleglobal.com/jp/help/doc/5fc6facf1ee5c2001d3f1143
