@@ -22,9 +22,7 @@ https://developers.google.com/admob/ios/data-disclosure?hl=ja
 
 ## nend
 
-https://nend.net/privacy/sdkpolicy
-
-収集データについては「第１編 ユーザーの確認事項」に記載があります。
+https://github.com/fan-ADN/nendSDK-iOS/wiki/nendSDK-%E3%83%87%E3%83%BC%E3%82%BF%E5%8F%8E%E9%9B%86%E9%A0%85%E7%9B%AE
 
 ## Unity
 
