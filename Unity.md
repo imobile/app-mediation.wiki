@@ -23,6 +23,7 @@ AdMob管理画面のメディエーションの設定は弊社側で行います
 - [maio(英語)](https://developers.google.com/admob/unity/mediation/maio#step_3_import_the_maio_sdk_and_adapter)
 - [Unity Ads(英語)](https://developers.google.com/admob/unity/mediation/unity#step_3_import_the_unity_sdk_and_adapter)
 - [AppLovin(英語)](https://developers.google.com/admob/unity/mediation/applovin#import)
+- [nend(英語)](https://developers.google.com/admob/unity/mediation/nend#step_3_import_the_nend_sdk_and_adapter)
 
 ## 実装
 
