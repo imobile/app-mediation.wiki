@@ -26,7 +26,7 @@ https://developers.google.com/admob/ios/ios14#skadnetwork
 
 [Unity_SKAdNetwork.txt](https://github.com/imobile/app-mediation/files/5640351/Unity_SKAdNetwork.txt)
 
-## Pangle （SKAdNetwork対応SDK： 3.2.5.1以上）
+## Pangle （SKAdNetwork対応SDK： 3.3.6.2以上）
 
 [Pangle_SKAdNetwork.txt](https://github.com/imobile/app-mediation/files/5640352/Pangle_SKAdNetwork.txt)
 
