@@ -20,11 +20,12 @@ inhibit_all_warnings!
 # Pods
 target 'YOUR_PROJECT_NAME' do
     pod 'AppLovinSDK'
-    pod 'AppLovinMediationByteDanceAdapter'    # Pangleを利用しない場合は削除
-    pod 'AppLovinMediationGoogleAdapter'       # AdMobを利用しない場合は削除
-    pod 'AppLovinMediationMaioAdapter'         # maioを利用しない場合は削除
-    pod 'AppLovinMediationNendAdapter'         # nendを利用しない場合は削除
-    pod 'AppLovinMediationUnityAdsAdapter'     # Unity Adsを利用しない場合は削除
+    pod 'AppLovinMediationByteDanceAdapter'          # Pangleを利用しない場合は削除
+    pod 'AppLovinMediationGoogleAdapter'             # AdMobを利用しない場合は削除
+    pod 'AppLovinMediationGoogleAdManagerAdapter'    # Ad Managerを利用しない場合は削除
+    pod 'AppLovinMediationMaioAdapter'               # maioを利用しない場合は削除
+    pod 'AppLovinMediationNendAdapter'               # nendを利用しない場合は削除
+    pod 'AppLovinMediationUnityAdsAdapter'           # Unity Adsを利用しない場合は削除
 end
 ```
 
@@ -37,6 +38,42 @@ pod install --repo-update
 To receive release updates, subscribe to our [GitHub repository](https://github.com/AppLovin/AppLovin-MAX-SDK-iOS) .
 
 Note: AppLovin SDK requires the minimum iOS deployment target to be iOS 9.0 and above.
+
+### Add your Google AdMob App ID
+
+AdMobをご利用の場合は以下の設定を追加してください。
+
+In your app's `Info.plist` , add a `GADApplicationIdentifier` key with a string value of your AdMob App ID.
+
+```xml
+<key>GADApplicationIdentifier</key>
+<string>YOUR_ADMOB_APP_ID</string>
+```
+
+### Enable Google Ad Manager
+
+Ad Managerをご利用の場合は以下の設定を追加してください。
+
+In your app's `Info.plist` , add a `GADIsAdManagerApp` with the value of YES.
+
+```xml
+<key>GADIsAdManagerApp</key>
+<string>YES</string>
+```
+
+### Disable App Transport Security
+
+AdMob、Ad Managerをご利用の場合は以下の設定を追加してください。
+
+Disable App Transport Security (ATS) by adding `NSAppTransportSecurity` to your app's `Info.plist` . Then add the key `NSAllowsArbitraryLoads` and set to `YES` . Make sure this is the ONLY key present.
+
+```xml
+<key>NSAppTransportSecurity</key>
+<dict>
+    <key>NSAllowsArbitraryLoads</key>
+    <true/>
+</dict>
+```
 
 ## Add your AppLovin SDK Key
 
