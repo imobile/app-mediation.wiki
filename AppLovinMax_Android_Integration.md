@@ -18,15 +18,52 @@ repositories {
 
 dependencies {
     implementation 'com.applovin:applovin-sdk:+'
-    implementation 'com.applovin.mediation:bytedance-adapter:+'    // Pangleを利用しない場合は削除
-    implementation 'com.applovin.mediation:google-adapter:+'       // AdMobを利用しない場合は削除
-    implementation 'com.applovin.mediation:maio-adapter:+'         // maioを利用しない場合は削除
-    implementation 'com.applovin.mediation:nend-adapter:+'         // nendを利用しない場合は削除
-    implementation 'com.applovin.mediation:unityads-adapter:+'     // Unity Adsを利用しない場合は削除
+    implementation 'com.applovin.mediation:bytedance-adapter:+'            // Pangleを利用しない場合は削除
+    implementation 'com.applovin.mediation:google-adapter:+'               // AdMobを利用しない場合は削除
+    implementation 'com.applovin.mediation:google-ad-manager-adapter:+'    // Ad Managerを利用しない場合は削除
+    implementation 'com.applovin.mediation:maio-adapter:+'                 // maioを利用しない場合は削除
+    implementation 'com.applovin.mediation:nend-adapter:+'                 // nendを利用しない場合は削除
+    implementation 'com.applovin.mediation:unityads-adapter:+'             // Unity Adsを利用しない場合は削除
 }
 ```
 
 To receive release updates, subscribe to our [GitHub repository](https://github.com/AppLovin/AppLovin-MAX-SDK-Android) .
+
+### Add your Google AdMob App ID
+
+AdMobをご利用の場合は以下の設定を追加してください。
+
+In your app's `AndroidManifest.xml` , add a `<meta-data>` tag inside the `<application>` tag and replace `INSERT_YOUR_ADMOB_APP_ID_HERE` with your AdMob App ID.
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<manifest ... >
+    <application ... >
+        <meta-data
+            android:name="com.google.android.gms.ads.APPLICATION_ID"
+            android:value="INSERT_YOUR_ADMOB_APP_ID_HERE"/>
+        ...
+    </application>
+</manifest>
+```
+
+### Enable Google Ad Manager
+
+Ad Managerをご利用の場合は以下の設定を追加してください。
+
+In your app's `AndroidManifest.xml` , add a `<meta-data>` tag inside the `<application>` tag.
+
+```xml
+<?xml version="1.0" encoding="utf-8"?>
+<manifest ... >
+    <application ... >
+        <meta-data
+              android:name="com.google.android.gms.ads.AD_MANAGER_APP"
+              android:value="true"/>
+        ...
+    </application>
+</manifest>
+```
 
 ## Add your AppLovin SDK Key
 
