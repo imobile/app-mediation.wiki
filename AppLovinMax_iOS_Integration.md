@@ -41,7 +41,7 @@ Note: AppLovin SDK requires the minimum iOS deployment target to be iOS 9.0 and 
 
 ### Add your Google AdMob App ID
 
-AdMobをご利用の場合は以下の設定を追加してください。
+**※ AdMobをご利用の場合は以下の設定を追加してください。**
 
 In your app's `Info.plist` , add a `GADApplicationIdentifier` key with a string value of your AdMob App ID.
 
