@@ -52,7 +52,7 @@ In your app's `Info.plist` , add a `GADApplicationIdentifier` key with a string 
 
 ### Enable Google Ad Manager
 
-Ad Managerをご利用の場合は以下の設定を追加してください。
+**※ Ad Managerをご利用の場合は以下の設定を追加してください。**
 
 In your app's `Info.plist` , add a `GADIsAdManagerApp` with the value of YES.
 
@@ -63,7 +63,7 @@ In your app's `Info.plist` , add a `GADIsAdManagerApp` with the value of YES.
 
 ### Disable App Transport Security
 
-AdMob、Ad Managerをご利用の場合は以下の設定を追加してください。
+**※ AdMob、Ad Managerをご利用の場合は以下の設定を追加してください。**
 
 Disable App Transport Security (ATS) by adding `NSAppTransportSecurity` to your app's `Info.plist` . Then add the key `NSAllowsArbitraryLoads` and set to `YES` . Make sure this is the ONLY key present.
 
