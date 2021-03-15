@@ -31,7 +31,7 @@ To receive release updates, subscribe to our [GitHub repository](https://github.
 
 ### Add your Google AdMob App ID
 
-** ※AdMobをご利用の場合は以下の設定を追加してください。**
+**※ AdMobをご利用の場合は以下の設定を追加してください。**
 
 In your app's `AndroidManifest.xml` , add a `<meta-data>` tag inside the `<application>` tag and replace `INSERT_YOUR_ADMOB_APP_ID_HERE` with your AdMob App ID.
 
@@ -49,7 +49,7 @@ In your app's `AndroidManifest.xml` , add a `<meta-data>` tag inside the `<appli
 
 ### Enable Google Ad Manager
 
-Ad Managerをご利用の場合は以下の設定を追加してください。
+**※ Ad Managerをご利用の場合は以下の設定を追加してください。**
 
 In your app's `AndroidManifest.xml` , add a `<meta-data>` tag inside the `<application>` tag.
 
