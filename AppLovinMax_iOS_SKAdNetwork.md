@@ -6,7 +6,7 @@
 
 https://developer.apple.com/documentation/storekit/skadnetwork/configuring_the_participating_apps
 
-## AppLovin （SKAdNetwork対応SDK： 6.13.4以上）
+## AppLovin （SKAdNetwork対応SDK： 10.0.0以上）
 
 [AppLovin_SKAdNetwork.txt](https://github.com/imobile/app-mediation/files/5640340/AppLovin_SKAdNetwork.txt)
 
