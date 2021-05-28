@@ -30,6 +30,10 @@ https://partner.dashboard.unity3d.com/skadnetworkids
 
 [Pangle_SKAdNetwork.txt](https://github.com/imobile/app-mediation/files/5640221/Pangle_SKAdNetwork.txt)
 
+## ironSource （SKAdNetwork対応SDK： 7.0.0以上）
+
+[ironSource_SKAdNetwork.txt](https://github.com/imobile/app-mediation/files/6559146/ironSource_SKAdNetwork.txt)
+
 ## Amazon TAM （SKAdNetwork対応SDK： 3.4.0以上）
 
 [AmazonTAM_SKAdNetwork.txt](https://github.com/imobile/app-mediation/files/5640224/AmazonTAM_SKAdNetwork.txt)
