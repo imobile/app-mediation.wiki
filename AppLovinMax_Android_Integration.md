@@ -11,9 +11,10 @@
 ```groovy
 // Repos
 repositories {
+    maven { url "https://artifact.bytedance.com/repository/pangle" }        // Pangleを利用しない場合は削除
     maven { url "https://imobile-maio.github.io/maven" }                    // maioを利用しない場合は削除
     maven { url "http://fan-adn.github.io/nendSDK-Android-lib/library" }    // nendを利用しない場合は削除
-    maven { url "https://artifact.bytedance.com/repository/pangle" }
+    maven { url "https://android-sdk.is.com" }                              // ironSourceを利用しない場合は削除
 }
 
 dependencies {
@@ -24,6 +25,7 @@ dependencies {
     implementation 'com.applovin.mediation:maio-adapter:+'                 // maioを利用しない場合は削除
     implementation 'com.applovin.mediation:nend-adapter:+'                 // nendを利用しない場合は削除
     implementation 'com.applovin.mediation:unityads-adapter:+'             // Unity Adsを利用しない場合は削除
+    implementation 'com.applovin.mediation:ironsource-adapter:+'           // ironSourceを利用しない場合は削除
 }
 ```
 
