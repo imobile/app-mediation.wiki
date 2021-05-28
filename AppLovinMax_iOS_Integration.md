@@ -26,6 +26,7 @@ target 'YOUR_PROJECT_NAME' do
     pod 'AppLovinMediationMaioAdapter'               # maioを利用しない場合は削除
     pod 'AppLovinMediationNendAdapter'               # nendを利用しない場合は削除
     pod 'AppLovinMediationUnityAdsAdapter'           # Unity Adsを利用しない場合は削除
+    pod 'AppLovinMediationIronSourceAdapter'         # ironSourceを利用しない場合は削除
 end
 ```
 
@@ -63,7 +64,7 @@ In your app's `Info.plist` , add a `GADIsAdManagerApp` with the value of YES.
 
 ### Disable App Transport Security
 
-**※ AdMob、Ad Managerをご利用の場合は以下の設定を追加してください。**
+**※ AdMob、Ad Manager、Pangle、ironSourceをご利用の場合は以下の設定を追加してください。**
 
 Disable App Transport Security (ATS) by adding `NSAppTransportSecurity` to your app's `Info.plist` . Then add the key `NSAllowsArbitraryLoads` and set to `YES` . Make sure this is the ONLY key present.
 
