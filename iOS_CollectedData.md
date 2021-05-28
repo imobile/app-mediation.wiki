@@ -36,6 +36,10 @@ https://unityads.unity3d.com/help/ios/apple-privacy-survey
 
 https://www.pangleglobal.com/jp/help/doc/5fc6facf1ee5c2001d3f1143
 
+## ironSource
+
+https://developers.ironsrc.com/ironsource-mobile/unity/apples-privacy-questionnaire-answers-ironsource/
+
 ## Amazon TAM
 
 準備中
