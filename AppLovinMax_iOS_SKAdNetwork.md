@@ -30,6 +30,10 @@ https://partner.dashboard.unity3d.com/skadnetworkids
 
 [Pangle_SKAdNetwork.txt](https://github.com/imobile/app-mediation/files/5640352/Pangle_SKAdNetwork.txt)
 
+## ironSource （SKAdNetwork対応SDK： 7.0.0以上）
+
+[ironSource_SKAdNetwork.txt](https://github.com/imobile/app-mediation/files/6559257/ironSource_SKAdNetwork.txt)
+
 ## 注意
 
 - リストは配信事業者のIDが増えるたびに更新されます。
