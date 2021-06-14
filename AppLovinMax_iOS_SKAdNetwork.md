@@ -10,7 +10,7 @@ https://developer.apple.com/documentation/storekit/skadnetwork/configuring_the_p
 
 [AppLovin_SKAdNetwork.txt](https://github.com/imobile/app-mediation/files/5640340/AppLovin_SKAdNetwork.txt)
 
-## maio （SKAdNetwork対応SDK： 現在準備中）
+## maio （SKAdNetwork対応SDK： 1.5.7以上）
 
 [maio_SKAdNetwork.txt](https://github.com/imobile/app-mediation/files/5640344/maio_SKAdNetwork.txt)
 
