@@ -6,7 +6,7 @@
 
 https://developer.apple.com/documentation/storekit/skadnetwork/configuring_the_participating_apps
 
-## i-mobile / maio （SKAdNetwork対応SDK： i-mobile:2.1.0以上、maioは現在準備中）
+## i-mobile / maio （SKAdNetwork対応SDK： i-mobile:2.1.0以上、maio:1.5.7以上）
 
 [i-mobile_maio_SKAdNetwork.txt](https://github.com/imobile/app-mediation/files/5640202/i-mobile_maio_SKAdNetwork.txt)
 
