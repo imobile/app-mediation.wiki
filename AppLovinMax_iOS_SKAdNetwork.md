@@ -8,7 +8,7 @@ https://developer.apple.com/documentation/storekit/skadnetwork/configuring_the_p
 
 ## AppLovin （SKAdNetwork対応SDK： 10.0.0以上）
 
-[AppLovin_SKAdNetwork.txt](https://github.com/imobile/app-mediation/files/5640340/AppLovin_SKAdNetwork.txt)
+https://dash.applovin.com/docs/v1/skadnetwork_ids.xml
 
 ## maio （SKAdNetwork対応SDK： 1.5.7以上）
 
