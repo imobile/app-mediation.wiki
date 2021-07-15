@@ -16,7 +16,7 @@ https://developers.google.com/admob/ios/ios14#skadnetwork
 
 ## AppLovin （SKAdNetwork対応SDK： 10.0.0以上）
 
-[AppLovin_SKAdNetwork.txt](https://github.com/imobile/app-mediation/files/5640217/AppLovin_SKAdNetwork.txt)
+https://dash.applovin.com/docs/v1/skadnetwork_ids.xml
 
 ## nend （SKAdNetwork対応SDK： 7.0.0以上）
 
