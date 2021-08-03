@@ -5,41 +5,42 @@
 Attach the following listeners and load the first rewarded ad:
 
 ```cs
-string rewardedAdUnitId = "YOUR_REWARDED_AD_UNIT_ID"
+string adUnitId = "YOUR_AD_UNIT_ID";
 int retryAttempt;
 
 public void InitializeRewardedAds()
 {
     // Attach callback
-    MaxSdkCallbacks.OnRewardedAdLoadedEvent += OnRewardedAdLoadedEvent;
-    MaxSdkCallbacks.OnRewardedAdLoadFailedEvent += OnRewardedAdFailedEvent;
-    MaxSdkCallbacks.OnRewardedAdFailedToDisplayEvent += OnRewardedAdFailedToDisplayEvent;
-    MaxSdkCallbacks.OnRewardedAdDisplayedEvent += OnRewardedAdDisplayedEvent;
-    MaxSdkCallbacks.OnRewardedAdClickedEvent += OnRewardedAdClickedEvent;
-    MaxSdkCallbacks.OnRewardedAdHiddenEvent += OnRewardedAdDismissedEvent;
-    MaxSdkCallbacks.OnRewardedAdReceivedRewardEvent += OnRewardedAdReceivedRewardEvent;
-
-    // Load the first RewardedAd
+    MaxSdkCallbacks.Rewarded.OnAdLoadedEvent += OnRewardedAdLoadedEvent;
+    MaxSdkCallbacks.Rewarded.OnAdLoadFailedEvent += OnRewardedAdLoadFailedEvent;
+    MaxSdkCallbacks.Rewarded.OnAdDisplayedEvent += OnRewardedAdDisplayedEvent;
+    MaxSdkCallbacks.Rewarded.OnAdClickedEvent += OnRewardedAdClickedEvent;
+    MaxSdkCallbacks.Rewarded.OnAdRevenuePaidEvent += OnRewardedAdRevenuePaidEvent;
+    MaxSdkCallbacks.Rewarded.OnAdHiddenEvent += OnRewardedAdHiddenEvent;
+    MaxSdkCallbacks.Rewarded.OnAdDisplayFailedEvent += OnRewardedAdFailedToDisplayEvent;
+    MaxSdkCallbacks.Rewarded.OnAdReceivedRewardEvent += OnRewardedAdReceivedRewardEvent;
+            
+    // Load the first rewarded ad
     LoadRewardedAd();
 }
 
 private void LoadRewardedAd()
 {
-    MaxSdk.LoadRewardedAd( rewardedAdUnitId );
+    MaxSdk.LoadRewardedAd(adUnitId);
 }
 
-private void OnRewardedAdLoadedEvent(string adUnitId)
+private void OnRewardedAdLoadedEvent(string adUnitId, MaxSdkBase.AdInfo adInfo)
 {
-    // Rewarded ad is ready to be shown. MaxSdk.IsRewardedAdReady(rewardedAdUnitId) will now return 'true'
+    // Rewarded ad is ready for you to show. MaxSdk.IsRewardedAdReady(adUnitId) now returns 'true'.
 
     // Reset retry attempt
     retryAttempt = 0;
 }
 
-private void OnRewardedAdFailedEvent(string adUnitId, int errorCode)
+private void OnRewardedAdLoadFailedEvent(string adUnitId, MaxSdkBase.ErrorInfo errorInfo)
 {
     // Rewarded ad failed to load 
-    // We recommend retrying with exponentially higher delays up to a maximum delay (in this case 64 seconds)
+    // AppLovin recommends that you retry with exponentially higher delays, up to a maximum delay (in this case 64 seconds).
 
     retryAttempt++;
     double retryDelay = Math.Pow(2, Math.Min(6, retryAttempt));
@@ -47,25 +48,30 @@ private void OnRewardedAdFailedEvent(string adUnitId, int errorCode)
     Invoke("LoadRewardedAd", (float) retryDelay);
 }
 
-private void OnRewardedAdFailedToDisplayEvent(string adUnitId, int errorCode)
+private void OnRewardedAdDisplayedEvent(string adUnitId, MaxSdkBase.AdInfo adInfo) {}
+
+private void OnRewardedAdFailedToDisplayEvent(string adUnitId, MaxSdkBase.ErrorInfo errorInfo, MaxSdkBase.AdInfo adInfo)
 {
-    // Rewarded ad failed to display. We recommend loading the next ad
+    // Rewarded ad failed to display. AppLovin recommends that you load the next ad.
     LoadRewardedAd();
 }
 
-private void OnRewardedAdDisplayedEvent(string adUnitId) {}
+private void OnRewardedAdClickedEvent(string adUnitId, MaxSdkBase.AdInfo adInfo) {}
 
-private void OnRewardedAdClickedEvent(string adUnitId) {}
-
-private void OnRewardedAdDismissedEvent(string adUnitId)
+private void OnRewardedAdHiddenEvent(string adUnitId, MaxSdkBase.AdInfo adInfo)
 {
     // Rewarded ad is hidden. Pre-load the next ad
     LoadRewardedAd();
 }
 
-private void OnRewardedAdReceivedRewardEvent(string adUnitId, MaxSdk.Reward reward)
+private void OnRewardedAdReceivedRewardEvent(string adUnitId, MaxSdk.Reward reward, MaxSdkBase.AdInfo adInfo)
 {
-    // Rewarded ad was displayed and user should receive the reward
+    // The rewarded ad displayed and the user should receive the reward.
+}
+
+private void OnRewardedAdRevenuePaidEvent(string adUnitId, MaxSdkBase.AdInfo adInfo)
+{
+    // Ad revenue paid. Use this callback to track user revenue.
 }
 ```
 
