@@ -16,6 +16,10 @@ https://www.applovin.com/privacy-jp/
 
 https://github.com/imobile-maio/maio-iOS-SDK#%E5%8F%8E%E9%9B%86%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6
 
+## Google Ad Manager(Adx)
+
+https://developers.google.com/ad-manager/mobile-ads-sdk/ios/data-disclosure
+
 ## AdMob
 
 https://developers.google.com/admob/ios/data-disclosure?hl=ja
