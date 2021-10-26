@@ -4,7 +4,7 @@
 
 To receive release updates, subscribe to our [GitHub repository](https://github.com/AppLovin/AppLovin-MAX-Unity-Plugin).
 
-[**Unity Plugin 3.1.8 (Android 9.14.5 & iOS 6.14.5)**](https://bintray.com/applovin/Unity/download_file?file_path=AppLovin-MAX-Unity-Plugin-3.1.8-Android-9.14.5-iOS-6.14.5.unitypackage)
+[**Unity Plugin 4.3.11 (Android 10.3.4 & iOS 10.3.6)**](https://artifacts.applovin.com/unity/com/applovin/applovin-sdk/AppLovin-MAX-Unity-Plugin-4.3.11-Android-10.3.4-iOS-10.3.6.unitypackage)
 
 ## Requirements
 
