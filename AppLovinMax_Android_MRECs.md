@@ -1,8 +1,8 @@
 # MRECs
 
-## Loading and showing MRECs programmatically
+## Loading and Showing MRECs Programmatically
 
-To load a MREC ad, create a `MaxAdView` object with your ad unit and call `loadAd()` . To show, add the `MaxAdView` object as a subview of your view hierarchy. You should implement `MaxAdViewAdListener` to be notified when your ad is ready and of other ad-related events.
+To load an MREC ad, create a `MaxAdView` object corresponding to your ad unit and call its `loadAd()` method. To show the ad, add the `MaxAdView` object as a subview of your view hierarchy. Implement `MaxAdViewAdListener` so that you are notified when your ad is ready and of other ad-related events.
 
 ```java
 // Java
@@ -38,10 +38,10 @@ public class ExampleActivity extends Activity
     public void onAdLoaded(final MaxAd maxAd) {}
 
     @Override
-    public void onAdLoadFailed(final String adUnitId, final int errorCode) {}
+    public void onAdLoadFailed(final String adUnitId, final MaxError error) {}
 
     @Override
-    public void onAdDisplayFailed(final MaxAd maxAd, final int errorCode) {}
+    public void onAdDisplayFailed(final MaxAd maxAd, final MaxError error) {}
 
     @Override
     public void onAdClicked(final MaxAd maxAd) {}
@@ -51,7 +51,7 @@ public class ExampleActivity extends Activity
 
     @Override
     public void onAdCollapsed(final MaxAd maxAd) {}
-
+    
     @Override
     public void onAdDisplayed(final MaxAd maxAd) { /* DO NOT USE - THIS IS RESERVED FOR FULLSCREEN ADS ONLY AND WILL BE REMOVED IN A FUTURE SDK RELEASE */ }
 
@@ -91,9 +91,9 @@ class ExampleActivity : Activity(), MaxAdViewAdListener
     // MAX Ad Listener
     override fun onAdLoaded(maxAd: MaxAd) {}
 
-    override fun onAdLoadFailed(adUnitId: String, errorCode: Int) {}
+    override fun onAdLoadFailed(adUnitId: String?, error: MaxError?) {}
 
-    override fun onAdDisplayFailed(maxAd: MaxAd, errorCode: Int) {}
+    override fun onAdDisplayFailed(ad: MaxAd?, error: MaxError?) {}
 
     override fun onAdClicked(maxAd: MaxAd) {}
 
@@ -107,7 +107,7 @@ class ExampleActivity : Activity(), MaxAdViewAdListener
 }
 ```
 
-## Loading and showing MRECs in Layout Editor
+## Loading and Showing MRECs in Layout Editor
 
 Alternatively, you can add MAX MRECs to your view layout XML:
 
@@ -122,7 +122,7 @@ Alternatively, you can add MAX MRECs to your view layout XML:
 </com.applovin.mediation.ads.MaxAdView>
 ```
 
-To hide a MREC ad, call the following:
+To hide an MREC ad, make the following calls:
 
 ```java
 // Java
@@ -138,7 +138,7 @@ adView.visibility = View.GONE
 adView.stopAutoRefresh()
 ```
 
-To show a MREC ad, call the following:
+To show an MREC ad, make the following calls:
 
 ```java
 // Java
