@@ -1,8 +1,8 @@
 # Interstitials
 
-## Loading an interstitial
+## Loading an Interstitial Ad
 
-To load an interstitial ad, simply instantiate a `MaxInterstitialAd` object with your ad unit and call `loadAd()` . You should implement `MaxAdListener` to be notified when your ad is ready and of other ad-related events.
+To load an interstitial ad, instantiate a `MaxInterstitialAd` object corresponding to your ad unit and call its `loadAd()` method. Implement `MaxAdListener` so that you are notified when your ad is ready and of other ad-related events.
 
 ```java
 // Java
@@ -33,7 +33,7 @@ public class ExampleActivity extends Activity
     }
 
     @Override
-    public void onAdLoadFailed(final String adUnitId, final int errorCode)
+    public void onAdLoadFailed(final String adUnitId, final MaxError error)
     {
         // Interstitial ad failed to load 
         // We recommend retrying with exponentially higher delays up to a maximum delay (in this case 64 seconds)
@@ -52,7 +52,7 @@ public class ExampleActivity extends Activity
     }
 
     @Override
-    public void onAdDisplayFailed(final MaxAd maxAd, final int errorCode)
+    public void onAdDisplayFailed(final MaxAd maxAd, final MaxError error)
     {
         // Interstitial ad failed to display. We recommend loading the next ad
         interstitialAd.loadAd();
@@ -99,7 +99,7 @@ class ExampleActivity : Activity(), MaxAdListener
         retryAttempt = 0.0
     }
 
-    override fun onAdLoadFailed(adUnitId: String, errorCode: Int)
+    override fun onAdLoadFailed(adUnitId: String?, error: MaxError?)
     {
         // Interstitial ad failed to load
         // We recommend retrying with exponentially higher delays up to a maximum delay (in this case 64 seconds)
@@ -110,7 +110,7 @@ class ExampleActivity : Activity(), MaxAdListener
         Handler().postDelayed( { interstitialAd.loadAd() }, delayMillis )
     }
 
-    override fun onAdDisplayFailed(maxAd: MaxAd, errorCode: Int)
+    override fun onAdDisplayFailed(ad: MaxAd?, error: MaxError?)
     {
         // Interstitial ad failed to display. We recommend loading the next ad
         interstitialAd.loadAd()
@@ -128,9 +128,9 @@ class ExampleActivity : Activity(), MaxAdListener
 }
 ```
 
-## Showing an interstitial ad
+## Showing an Interstitial Ad
 
-To show an interstitial ad, call `showAd()` on the `MaxInterstitialAd` object created above.
+To show an interstitial ad, call `showAd()` on the `MaxInterstitialAd` object that you created.
 
 ```java
 // Java
