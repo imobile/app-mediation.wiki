@@ -1,8 +1,11 @@
 # Rewarded Ads
 
-## Loading a rewarded ad
+**Related Content:** [“What are Rewarded Video Ads?”](https://blog.applovin.com/what-are-rewarded-video-ads/) from AppLovin’s Blog.
 
-To load a rewarded ad, retrieve a `MaxRewardedAd` object with your rewarded ad unit and call `loadAd()`. You should implement `MaxRewardedAdListener` to be notified when your ad is ready and of other ad-related events.
+## Loading a Rewarded Ad
+
+To load a rewarded ad, get an instance of a `MaxRewardedAd` object that corresponds to your rewarded ad unit and then call its `loadAd()` method. Implement `MaxRewardedAdListener` so that you are notified when your ad is ready and of other ad-related events.
+
 
 ```java
 // Java
@@ -32,7 +35,7 @@ public class ExampleActivity extends Activity
     }
 
     @Override
-    public void onAdLoadFailed(final String adUnitId, final int errorCode)
+    public void onAdLoadFailed(final String adUnitId, final MaxError error)
     {
         // Rewarded ad failed to load 
         // We recommend retrying with exponentially higher delays up to a maximum delay (in this case 64 seconds)
@@ -51,7 +54,7 @@ public class ExampleActivity extends Activity
     }
 
     @Override
-    public void onAdDisplayFailed(final MaxAd maxAd, final int errorCode)
+    public void onAdDisplayFailed(final MaxAd maxAd, final MaxError error)
     {
         // Rewarded ad failed to display. We recommend loading the next ad
         rewardedAd.loadAd();
@@ -109,7 +112,7 @@ class ExampleActivity : Activity(), MaxRewardedAdListener
         retryAttempt = 0.0
     }
 
-    override fun onAdLoadFailed(adUnitId: String, errorCode: Int)
+    override fun onAdLoadFailed(adUnitId: String?, error: MaxError?)
     {
         // Rewarded ad failed to load 
         // We recommend retrying with exponentially higher delays up to a maximum delay (in this case 64 seconds)
@@ -120,7 +123,7 @@ class ExampleActivity : Activity(), MaxRewardedAdListener
         Handler().postDelayed( { rewardedAd.loadAd() }, delayMillis )
     }
 
-    override fun onAdDisplayFailed(maxAd: MaxAd, errorCode: Int)
+    override fun onAdDisplayFailed(ad: MaxAd?, error: MaxError?)
     {
         // Rewarded ad failed to display. We recommend loading the next ad
         rewardedAd.loadAd()
@@ -147,9 +150,9 @@ class ExampleActivity : Activity(), MaxRewardedAdListener
 }
 ```
 
-## Showing a rewarded ad
+## Showing a Rewarded Ad
 
-To show a rewarded ad, call `showAd()` on the `MaxRewardedAd` object we created above.
+To show a rewarded ad, call `showAd()` on the `MaxRewardedAd` object you created.
 
 ```java
 // Java
