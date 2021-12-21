@@ -1,8 +1,8 @@
 # MRECs
 
-## Loading and showing MRECs
+## Loading an MREC
 
-To load a MREC ad, create a `MAAdView` object with your ad unit and call `loadAd` . To show, add the `MAAdView` object as a subview of your view hierarchy. You should implement `MAAdViewAdDelegate` to be notified of when your ad is ready and other ad events.
+To load an MREC ad, create a `MAAdView` object corresponding to your ad unit and call its `loadAd` method. To show the ad, add the `MAAdView` object as a subview of your view hierarchy. Implement `MAAdViewAdDelegate` so that you are notified when your ad is ready and of other ad-related events.
 
 ```objc
 // Objective-C
@@ -18,7 +18,7 @@ To load a MREC ad, create a `MAAdView` object with your ad unit and call `loadAd
 
 - (void)createMRECAd
 {
-    self.adView = [[MAAdView alloc] initWithAdUnitIdentifier: @"YOUR_AD_UNIT_ID" adFormat: MAAdFormat.mrec];
+    self.adView = [[MAAdView alloc] initWithAdUnitIdentifier: @"YOUR_AD_UNIT_ID" adlanguage: MAAdFormat.mrec];
     self.adView.delegate = self;
 
     // MREC width and height are 300 and 250 respectively, on iPhone and iPad
@@ -43,11 +43,11 @@ To load a MREC ad, create a `MAAdView` object with your ad unit and call `loadAd
 
 - (void)didLoadAd:(MAAd *)ad {}
 
-- (void)didFailToLoadAdForAdUnitIdentifier:(NSString *)adUnitIdentifier withErrorCode:(NSInteger)errorCode {}
+- (void)didFailToLoadAdForAdUnitIdentifier:(NSString *)adUnitIdentifier withError:(MAError *)error {}
 
 - (void)didClickAd:(MAAd *)ad {}
 
-- (void)didFailToDisplayAd:(MAAd *)ad withErrorCode:(NSInteger)errorCode {}
+- (void)didFailToDisplayAd:(MAAd *)ad withError:(MAError *)error {}
 
 #pragma mark - MAAdViewAdDelegate Protocol
 
@@ -72,7 +72,7 @@ class ExampleViewController: UIViewController, MAAdViewAdDelegate
 
     func createMRECAd
     {
-        adView = MAAdView(adUnitIdentifier: "YOUR_AD_UNIT_ID", adFormat: MAAdFormat.mrec)
+        adView = MAAdView(adUnitIdentifier: "YOUR_AD_UNIT_ID", adlanguage: MAAdFormat.mrec)
         adView.delegate = self
     
         // MREC width and height are 300 and 250 respectively, on iPhone and iPad
@@ -97,11 +97,11 @@ class ExampleViewController: UIViewController, MAAdViewAdDelegate
 
     func didLoad(_ ad: MAAd) {}
 
-    func didFailToLoadAd(forAdUnitIdentifier adUnitIdentifier: String, withErrorCode errorCode: Int) {}
+    func didFailToLoadAd(forAdUnitIdentifier adUnitIdentifier: String, withError error: MAError) {}
 
     func didClick(_ ad: MAAd) {}
 
-    func didFail(toDisplay ad: MAAd, withErrorCode errorCode: Int) {}
+    func didFail(toDisplay ad: MAAd, withError error: MAError) {}
 
     // MARK: MAAdViewAdDelegate Protocol
 
@@ -116,7 +116,9 @@ class ExampleViewController: UIViewController, MAAdViewAdDelegate
 }
 ```
 
-To hide a MREC ad, call the following:
+## Hiding and Showing an MREC
+
+To hide an MREC ad, add the following code:
 
 ```objc
 // Objective-C
@@ -132,7 +134,7 @@ adView.isHidden = true
 adView.stopAutoRefresh()
 ```
 
-To show a MREC ad, call the following:
+To show an MREC ad, add the following code:
 
 ```objc
 // Objective-C
