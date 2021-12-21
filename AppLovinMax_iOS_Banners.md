@@ -1,8 +1,10 @@
 # Banners
 
-## Loading and showing banners
+**Related Content:** [“Why mobile banners ads persist in a video and playable world”](https://dash.applovin.com/documentation/mediation/ios/getting-started/banners#:~:text=%E2%80%9CWhy%20mobile%20banners%20ads%20persist%20in%20a%20video%20and%20playable%20world%E2%80%9D) from AppLovin’s Blog.
 
-To load a Banner ad, create a `MAAdView` object with your ad unit and call `loadAd` . To show, add the `MAAdView` object as a subview of your view hierarchy. You should implement M`AAdViewAdDelegate` to be notified of when your ad is ready and other ad events.
+## Loading a Banner
+
+To load a banner, create a `MAAdView` object that corresponds to your ad unit and call its `loadAd` method. To show that ad, add the `MAAdView` object as a subview of your view hierarchy. Implement `MAAdViewAdDelegate` so that you are notified of when your ad is ready and of other ad-related events.
 
 ```objc
 // Objective-C
@@ -29,7 +31,7 @@ To load a Banner ad, create a `MAAdView` object with your ad unit and call `load
 
     self.adView.frame = CGRectMake(x, y, width, height);
 
-    // Set background or background color for banner ads to be fully functional
+    // Set background or background color for banners to be fully functional
     self.adView.backgroundColor = BACKGROUND_COLOR;
 
     [self.view addSubview: self.adView];
@@ -42,11 +44,12 @@ To load a Banner ad, create a `MAAdView` object with your ad unit and call `load
 
 - (void)didLoadAd:(MAAd *)ad {}
 
-- (void)didFailToLoadAdForAdUnitIdentifier:(NSString *)adUnitIdentifier withErrorCode:(NSInteger)errorCode {}
+- (void)didFailToLoadAdForAdUnitIdentifier:(NSString *)adUnitIdentifier withError:(MAError *)error {}
 
 - (void)didClickAd:(MAAd *)ad {}
 
-- (void)didFailToDisplayAd:(MAAd *)ad withErrorCode:(NSInteger)errorCode {}
+- (void)didFailToDisplayAd:(MAAd *)ad withError:(MAError *)error {}
+
 
 #pragma mark - MAAdViewAdDelegate Protocol
 
@@ -82,7 +85,7 @@ class ExampleViewController: UIViewController, MAAdViewAdDelegate
     
         adView.frame = CGRect(x: x, y: y, width: width, height: height)
     
-        // Set background or background color for banner ads to be fully functional
+        // Set background or background color for banners to be fully functional
         adView.backgroundColor = BACKGROUND_COLOR
     
         view.addSubview(adView)
@@ -95,17 +98,19 @@ class ExampleViewController: UIViewController, MAAdViewAdDelegate
 
     func didLoad(_ ad: MAAd) {}
 
-    func didFailToLoadAd(forAdUnitIdentifier adUnitIdentifier: String, withErrorCode errorCode: Int) {}
+    func didFailToLoadAd(forAdUnitIdentifier adUnitIdentifier: String, withError error: MAError) {}
 
     func didClick(_ ad: MAAd) {}
 
-    func didFail(toDisplay ad: MAAd, withErrorCode errorCode: Int) {}
+    func didFail(toDisplay ad: MAAd, withError error: MAError) {}
 
+    
     // MARK: MAAdViewAdDelegate Protocol
 
     func didExpand(_ ad: MAAd) {}
 
     func didCollapse(_ ad: MAAd) {}
+
 
     // MARK: Deprecated Callbacks
 
@@ -114,7 +119,27 @@ class ExampleViewController: UIViewController, MAAdViewAdDelegate
 }
 ```
 
-To hide a banner, call the following:
+## Showing a Banner
+
+To show a banner, add the following code:
+
+```objc
+// Objective-C
+
+adView.hidden = NO;
+[adView startAutoRefresh];
+```
+
+```swift
+// Swift
+
+adView.isHidden = false
+adView.startAutoRefresh()
+```
+
+## Hiding a Banner
+
+To hide a banner, add the following code:
 
 ```objc
 // Objective-C
@@ -142,6 +167,66 @@ adView.hidden = NO;
 ```swift
 // Swift
 
-adView.isHidden = false
-adView.startAutoRefresh()
+adView.isHidden = true
+adView.stopAutoRefresh()
+```
+
+# Adaptive Banners
+
+**Note:** Only AdMob and Google Ad Manager support adaptive banners. MAX sizes banners from other networks normally.
+
+Adaptive banners are responsive banners with heights that derive from the device type and the width of the banner. You integrate adaptive banners in a similar way to how you integrate regular banners, except that you must set the height to the value returned by `MAAdFormat.banner.adaptiveSize.height` instead of 50 or 90. Before you load the ad, set the banner extra parameter `adaptive_banner` to `true` as in the code below:
+
+```objc
+// Objcective-C
+
+- (void)createBannerAd
+{
+    self.adView = [[MAAdView alloc] initWithAdUnitIdentifier: @"YOUR_AD_UNIT_ID"];
+    self.adView.delegate = self;
+    
+    // Get the adaptive banner height
+    CGFloat height = MAAdFormat.banner.adaptiveSize.height;
+    
+    // Stretch to the width of the screen for banners to be fully functional
+    CGFloat width = CGRectGetWidth(UIScreen.mainScreen.bounds);
+    
+    self.adView.frame = CGRectMake(x, y, width, height);
+    [self.adView setExtraParameterForKey: @"adaptive_banner" value: "true"];
+    
+    // Set background or background color for banners to be fully functional
+    self.adView.backgroundColor = BACKGROUND_COLOR;
+    
+    [self.view addSubview: self.adView];
+    
+    // Load the ad
+    [self.adView loadAd];
+}
+```
+
+```swift
+// Swift
+
+func createBannerAd
+{
+    adView = MAAdView(adUnitIdentifier: "YOUR_AD_UNIT_ID")
+    adView.delegate = self
+    
+    // Get the adaptive banner height.
+    let height: CGFloat = MAAdFormat.banner.adaptiveSize.height
+    
+    // Stretch to the width of the screen for banners to be fully functional
+    let width: CGFloat = UIScreen.main.bounds.width
+    
+    adView.frame = CGRect(x: x, y: y, width: width, height: height)
+    adView.setExtraParameterForKey("adaptive_banner", value: "true")
+    
+    // Set background or background color for banners to be fully functional
+    adView.backgroundColor = BACKGROUND_COLOR
+    
+    view.addSubview(adView)
+    
+    // Load the first ad
+    adView.loadAd()
+}
 ```
