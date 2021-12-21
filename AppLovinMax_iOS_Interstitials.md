@@ -1,8 +1,8 @@
 # Interstitials
 
-## Loading an interstitial
+## Loading an Interstitial Ad
 
-To load an interstitial ad, instantiate an `MAInterstitialAd` object with your ad unit and call `loadAd` . You should implement `MAAdDelegate` to be notified of when your ad is ready and other ad events.
+To load an interstitial ad, instantiate an `MAInterstitialAd` object corresponding to your ad unit and call its `loadAd` method. Implement `MAAdDelegate` so that you are notified when your ad is ready and of other ad-related events.
 
 ```objc
 // Objective-C
@@ -36,7 +36,7 @@ To load an interstitial ad, instantiate an `MAInterstitialAd` object with your a
     self.retryAttempt = 0;
 }
 
-- (void)didFailToLoadAdForAdUnitIdentifier:(NSString *)adUnitIdentifier withErrorCode:(NSInteger)errorCode
+- (void)didFailToLoadAdForAdUnitIdentifier:(NSString *)adUnitIdentifier withError:(MAError *)error
 {
     // Interstitial ad failed to load
     // We recommend retrying with exponentially higher delays up to a maximum delay (in this case 64 seconds)
@@ -59,7 +59,7 @@ To load an interstitial ad, instantiate an `MAInterstitialAd` object with your a
     [self.interstitialAd loadAd];
 }
 
-- (void)didFailToDisplayAd:(MAAd *)ad withErrorCode:(NSInteger)errorCode
+- (void)didFailToDisplayAd:(MAAd *)ad withError:(MAError *)error
 {
     // Interstitial ad failed to display. We recommend loading the next ad
     [self.interstitialAd loadAd];
@@ -95,7 +95,7 @@ class ExampleViewController: UIViewController, MAAdDelegate
         retryAttempt = 0
     }
 
-    func didFailToLoadAd(forAdUnitIdentifier adUnitIdentifier: String, withErrorCode errorCode: Int)
+    func didFailToLoadAd(forAdUnitIdentifier adUnitIdentifier: String, withError error: MAError)
     {
         // Interstitial ad failed to load 
         // We recommend retrying with exponentially higher delays up to a maximum delay (in this case 64 seconds)
@@ -118,7 +118,7 @@ class ExampleViewController: UIViewController, MAAdDelegate
         interstitialAd.load()
     }
 
-    func didFail(toDisplay ad: MAAd, withErrorCode errorCode: Int)
+    func didFail(toDisplay ad: MAAd, withError error: MAError)
     {
         // Interstitial ad failed to display. We recommend loading the next ad
         interstitialAd.load()
@@ -126,9 +126,9 @@ class ExampleViewController: UIViewController, MAAdDelegate
 }
 ```
 
-## Showing an interstitial ad
+## Showing an Interstitial Ad
 
-To show an interstitial ad, call `showAd` on the `MAInterstitialAd` object created above.
+To show an interstitial ad, call `showAd` on the `MAInterstitialAd` object that you instantiated.
 
 ```objc
 // Objective-C
