@@ -1,8 +1,10 @@
 # Rewarded Ads
 
-## Loading a rewarded ad
+Related Content: [“What are Rewarded Video Ads?”](https://blog.applovin.com/what-are-rewarded-video-ads/) from AppLovin’s Blog.
 
-To load a rewarded ad, retrieve a `MARewardedAd` object with your rewarded ad unit and call `loadAd` on it. You should implement `MARewardedAdDelegate` to be notified of when your ad is ready and other ad events.
+## Loading a Rewarded Ad
+
+To load a rewarded ad, get an instance of a `MARewardedAd` object that corresponds to your rewarded ad unit and then call its `loadAd` method. Implement `MARewardedAdDelegate` so that you are notified when your ad is ready and of other ad-related events.
 
 ```objc
 // Objective-C
@@ -148,9 +150,9 @@ class ExampleViewController : UIViewController, MARewardedAdDelegate
 }
 ```
 
-## Showing a rewarded ad
+## Showing a Rewarded Ad
 
-To show a rewarded ad, call `showAd` on the `MARewardedAd` object created above.
+To show a rewarded ad, call `showAd` on the `MARewardedAd` object you retrieved.
 
 ```objc
 // Objective-C
