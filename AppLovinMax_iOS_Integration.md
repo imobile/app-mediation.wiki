@@ -1,12 +1,18 @@
 # Integration
 
-## Download the latest SDK
+This page shows you how to download, import, and configure the AppLovin MAX SDK.
+
+**Warning:** Your build will fail if you do not build with Xcode 12 or higher. [The App Store now requires apps to be built with Xcode 12](https://developer.apple.com/news/?id=ib31uj1j). AppLovin recommends that you update Xcode to version 12.5 or higher in order to stay ahead of anticipated minimum requirements.
+
+**Note:** We removed version 10.3.0 because of an issue with initializing the SDK. Please use 10.3.2 instead.
+
+## Download the Latest SDK
 
 **※ CocoaPodsを利用せずに手動でSDKを導入したい場合は弊社営業にご連絡ください。**
 
 ### CocoaPods (Recommended)
 
-Add the following line to your Podfile.
+To integrate the AppLovin SDK through CocoaPods, first add the following line to your Podfile:
 
 **※ AppLovin MAXと共に配信するネットワークについては弊社担当営業よりご提案させていただきます。**
 
@@ -20,31 +26,31 @@ inhibit_all_warnings!
 # Pods
 target 'YOUR_PROJECT_NAME' do
     pod 'AppLovinSDK'
-    pod 'AppLovinMediationByteDanceAdapter'          # Pangleを利用しない場合は削除
     pod 'AppLovinMediationGoogleAdapter'             # AdMobを利用しない場合は削除
     pod 'AppLovinMediationGoogleAdManagerAdapter'    # Ad Managerを利用しない場合は削除
+    pod 'AppLovinMediationIronSourceAdapter'         # ironSourceを利用しない場合は削除
     pod 'AppLovinMediationMaioAdapter'               # maioを利用しない場合は削除
     pod 'AppLovinMediationNendAdapter'               # nendを利用しない場合は削除
+    pod 'AppLovinMediationByteDanceAdapter'          # Pangleを利用しない場合は削除
     pod 'AppLovinMediationUnityAdsAdapter'           # Unity Adsを利用しない場合は削除
-    pod 'AppLovinMediationIronSourceAdapter'         # ironSourceを利用しない場合は削除
 end
 ```
 
-Run the following on the command line.
+Then run the following on the command line:
 
 ```
 pod install --repo-update
 ```
 
-To receive release updates, subscribe to our [GitHub repository](https://github.com/AppLovin/AppLovin-MAX-SDK-iOS) .
+**Tip:** If you want to receive release updates, subscribe to our [GitHub repository](https://github.com/AppLovin/AppLovin-MAX-SDK-iOS).
 
-Note: AppLovin SDK requires the minimum iOS deployment target to be iOS 9.0 and above.
+**Note:** The SDK requires that you set the iOS deployment target to iOS 9.0 or above.
 
 ### Add your Google AdMob App ID
 
 **※ AdMobをご利用の場合は以下の設定を追加してください。**
 
-In your app's `Info.plist` , add a `GADApplicationIdentifier` key with a string value of your AdMob App ID.
+In your app’s `Info.plist` , add a `GADApplicationIdentifier` key with a String value of your AdMob App ID.
 
 ```xml
 <key>GADApplicationIdentifier</key>
@@ -55,7 +61,7 @@ In your app's `Info.plist` , add a `GADApplicationIdentifier` key with a string 
 
 **※ Ad Managerをご利用の場合は以下の設定を追加してください。**
 
-In your app's `Info.plist` , add a `GADIsAdManagerApp` with the value of YES.
+In your app’s `Info.plist` , add a `GADIsAdManagerApp` key with the Boolean value of YES.
 
 ```xml
 <key>GADIsAdManagerApp</key>
@@ -66,7 +72,7 @@ In your app's `Info.plist` , add a `GADIsAdManagerApp` with the value of YES.
 
 **※ AdMob、Ad Manager、Pangle、ironSourceをご利用の場合は以下の設定を追加してください。**
 
-Disable App Transport Security (ATS) by adding `NSAppTransportSecurity` to your app's `Info.plist` . Then add the key `NSAllowsArbitraryLoads` and set to `YES` . Make sure this is the ONLY key present.
+Disable App Transport Security (ATS) by adding `NSAppTransportSecurity` to your app’s `Info.plist` . Then add the key `NSAllowsArbitraryLoads` and set it to `YES` . Make sure this is the **only** key present.
 
 ```xml
 <key>NSAppTransportSecurity</key>
@@ -76,55 +82,76 @@ Disable App Transport Security (ATS) by adding `NSAppTransportSecurity` to your 
 </dict>
 ```
 
-## Add your AppLovin SDK Key
+## Add the SDK Key
 
-Go to your Project Settings. Select Info, click on one of the rows of Custom iOS Properties and click the + to add a new row. The key of the new row key should be `AppLovinSdkKey` and it should have your SDK key value.
+Open your Project Settings. Select Info. Click on one of the rows of Custom iOS Properties and click + to add a new row. Set the key in the new row to `AppLovinSdkKey` and set the value to your SDK key.
 
 **※ SDK keyにつきましては弊社営業からご連絡いたします。**
 
+## Enable Ad Review
+
+**Related Content:** [“Build Superior User Experience with MAX’s Ad Review”](https://blog.applovin.com/build-superior-user-experience-with-max-ad-review/) from AppLovin’s Blog.
+
+To enable the MAX Ad Review service, download AppLovinQualityServiceSetup-ios.rb and move it into your project folder. Open a terminal window, cd into your project folder and run:
+
+```
+ruby AppLovinQualityServiceSetup-ios.rb
+```
+
+**※ AppLovinQualityServiceSetup-ios.rbにつきましては弊社営業からご提供いたします。**
+
 ## Initialize the SDK
 
-Add the snippet below into your app delegate’s `application:applicationDidFinishLaunching:` method:
+Initialize the SDK in your app delegate’s `application:applicationDidFinishLaunching:` method.
+
+You may want to tag users with your own internal user ID so that you can then receive that ID in an impression-level user revenue API or in S2S rewarded postbacks. If so, set the user ID before you initialize the SDK.
+
+**Note:** You will see your user IDs in lowercased form in the postbacks.
 
 ```objc
 // Objective-C
 
 #import <AppLovinSDK/AppLovinSDK.h>
-...
 
 @implementation AppDelegate
 
 - (BOOL)application:(UIApplication *)application didFinishLaunchingWithOptions:(NSDictionary *)launchOptions
 {
+    // Please make sure to set the mediation provider value to @"max" to ensure proper functionality
     [ALSdk shared].mediationProvider = @"max";
+    
+    [ALSdk shared].userIdentifier = @"USER_ID";
+    
     [[ALSdk shared] initializeSdkWithCompletionHandler:^(ALSdkConfiguration *configuration) {
-        // AppLovin SDK is initialized, start loading ads
+        // Start loading ads
     }];
 
-    ...
+    …
 ```
 
 ```swift
 // Swift
+
+import AppLovinSDK
 
 @UIApplicationMain
 class AppDelegate: UIResponder, UIApplicationDelegate
 {
     func application(_ application: UIApplication, didFinishLaunchingWithOptions launchOptions: [UIApplication.LaunchOptionsKey: Any]?) -> Bool
     {
+        // Please make sure to set the mediation provider value to "max" to ensure proper functionality
         ALSdk.shared()!.mediationProvider = "max"
+        
+        ALSdk.shared()!.userIdentifier = "USER_ID"
+        
         ALSdk.shared()!.initializeSdk { (configuration: ALSdkConfiguration) in
-            // AppLovin SDK is initialized, start loading ads
+            // Start loading ads
         }
 
-        ...
+        …
 ```
 
 ## SKAdNetwork
-
-SKAdNetwork is a privacy safe method provided by Apple for ad networks to track installs. Up until iOS 14, most ad network campaign attribution has been based on a user’s IDFA, but on iOS 14 and beyond, SKAdNetwork will be used by advertisers to measure campaigns by attributing installs without an advertising ID. SKAdNetwork IDs for mediated networks will be provided in the Preparing Mediated Networks page.
-
-To use SKAdNetwork, app developers must define which networks have permission to show ads within their app. Please add the SKAdNetworkIdentifiers listed below to your app's Info.plist file as described [here](https://developer.apple.com/documentation/storekit/skadnetwork/configuring_the_participating_apps) .
 
 Please use the following for AppLovin SKAdNetwork IDs:
 
