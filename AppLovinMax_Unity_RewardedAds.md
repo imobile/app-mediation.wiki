@@ -1,8 +1,10 @@
 # Rewarded Ads
 
-## Loading a rewarded ad
+**Related Content:** [“What are Rewarded Video Ads?”](https://blog.applovin.com/what-are-rewarded-video-ads/) from AppLovin’s Blog.
 
-Attach the following listeners and load the first rewarded ad:
+## Loading a Rewarded Ad
+
+The following code shows you how to attach listeners and load the first rewarded ad:
 
 ```cs
 string adUnitId = "YOUR_AD_UNIT_ID";
@@ -75,13 +77,13 @@ private void OnRewardedAdRevenuePaidEvent(string adUnitId, MaxSdkBase.AdInfo adI
 }
 ```
 
-## Showing a rewarded ad
+## Showing a Rewarded Ad
 
-To show a rewarded ad, call the following:
+To show a rewarded ad, call `ShowRewardedAd()` :
 
 ```cs
-if (MaxSdk.IsRewardedAdReady(rewardedAdUnitId))
+if (MaxSdk.IsRewardedAdReady(adUnitId))
 {
-    MaxSdk.ShowRewardedAd(rewardedAdUnitId);
+    MaxSdk.ShowRewardedAd(adUnitId);
 }
 ```
