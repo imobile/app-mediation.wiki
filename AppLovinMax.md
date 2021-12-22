@@ -2,6 +2,10 @@
 
 本ドキュメントはアイモバイルが提供するAppLovin MAXの実装マニュアルになります。
 
+## App-ads.txtの設置
+
+[ストアの開発元URLとして登録されているサイトにApp-ads.txtを設置してください](https://github.com/imobile/app-mediation/wiki/AppLovinMax_App_ads_txt)。
+
 ## Android
 
 1. [初期設定](https://github.com/imobile/app-mediation/wiki/AppLovinMax_Android_Integration) を行ってください。
