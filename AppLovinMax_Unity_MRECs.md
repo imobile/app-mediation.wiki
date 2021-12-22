@@ -1,8 +1,8 @@
 # MRECs
 
-## Creating a MREC
+## Loading an MREC
 
-To load a MREC, call the following using your ad unit and desired adview position:
+To load an MREC, call `CreateMRec()` , passing in your ad unit ID and desired adview position:
 
 ```cs
 string mrecAdUnitId = "YOUR_MREC_AD_UNIT_ID"; // Retrieve the id from your account
@@ -14,15 +14,17 @@ public void InitializeMRecAds()
 }
 ```
 
-## Displaying a MREC
+The above example creates an MREC centered on the display ( `Centered` ). The complete list of position options are `TopLeft` , `TopCenter` , `TopRight` , `Centered` , `CenterLeft` , `CenterRight` , `BottomLeft` , `BottomCenter` , and `BottomRight` .
 
-To show a MREC ad, call the following:
+## Hiding and Showing an MREC
+
+To show an MREC ad, call `ShowMRec()` :
 
 ```cs
 MaxSdk.ShowMRec(mrecAdUnitId);
 ```
 
-To hide a MREC ad, call the following:
+To hide an MREC ad, call `HideMRec()` :
 
 ```cs
 MaxSdk.HideMRec(mrecAdUnitId);
