@@ -35,6 +35,6 @@ https://www.pangleglobal.com/support/doc/6203710f2b4ba300514c71a5
 
 https://developers.is.com/ironsource-mobile/general/google-data-safety-questionnaire/
 
-## AmazonTAM
+## Amazon TAM
 
 https://www.im-mediasolution.com/wp-content/uploads/2022/02/Amazon-Google-Play-Data-Safety-Guidance.pdf
