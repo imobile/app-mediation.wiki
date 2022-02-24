@@ -55,4 +55,4 @@ AdMob管理画面のメディエーションの設定は弊社側で行います
 
 ## SDK収集データ一覧
 
-[SDK収集データ一覧](https://github.com/imobile/app-mediation/wiki/Android_CollectedData)
+- [SDK収集データ一覧](https://github.com/imobile/app-mediation/wiki/Android_CollectedData)
