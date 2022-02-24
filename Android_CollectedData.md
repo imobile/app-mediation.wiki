@@ -28,6 +28,7 @@ https://docs.unity.com/ads/GoogleDataSafety.html
 ## Pangle
 
 https://www.pangleglobal.com/support/doc/6203710f2b4ba300514c71a5
+
 ※画面右上の言語設定をEnglishにしてご覧ください。
 
 ## ironSource
