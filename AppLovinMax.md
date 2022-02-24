@@ -17,6 +17,8 @@
     - [インタースティシャル](https://github.com/imobile/app-mediation/wiki/AppLovinMax_Android_Interstitials)
     - [リワード](https://github.com/imobile/app-mediation/wiki/AppLovinMax_Android_RewardedAds)
 
+- [SDK収集データ一覧](https://github.com/imobile/app-mediation/wiki/AppLovinMax_Android_CollectedData)
+
 ## iOS
 
 1. [初期設定](https://github.com/imobile/app-mediation/wiki/AppLovinMax_iOS_Integration) を行ってください。
