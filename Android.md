@@ -53,17 +53,6 @@ AdMob管理画面のメディエーションの設定は弊社側で行います
 - [サンプル(Java)](https://github.com/googleads/googleads-mobile-android-examples/tree/master/java/admob/RewardedVideoExample)
 - [サンプル(Kotlin)](https://github.com/googleads/googleads-mobile-android-examples/tree/master/kotlin/admob/RewardedVideoExample)
 
-## Ad Manager(Adx)からの移行時の注意
+## SDK収集データ一覧
 
-AdMobとAd Manager(Adx)の実装方法には一部で違いがあります。
-お問い合わせの多い点についてまとめましたので、Ad Managerから移行される方はご注意ください。
-
-### AdMobには個々のアプリにIDが存在する
-
-Ad Managerでは `AndroidManifest.xml` に [Ad Managerであることを示す固定値を記載する](https://developers.google.com/ad-manager/mobile-ads-sdk/android/quick-start?#update_your_androidmanifestxml) 必要がありました。
-AdMobでは同じ領域に [アプリIDを記載する](https://developers.google.com/admob/android/quick-start?#update_your_androidmanifestxml) 必要があります。
-Ad Managerのような固定値ではなく、アプリごとに異なる値になりますのでご注意ください。
-
-### AdMobではSDKの初期化処理が必要になる
-
-AdMobでは広告表示の前に `MobileAds.initialize()` メソッドを呼び出して、 [SDKを初期化する](https://developers.google.com/admob/android/quick-start#initialize_mobile_ads_sdk) 必要があります。
+[SDK収集データ一覧](https://github.com/imobile/app-mediation/wiki/Android_CollectedData)
