@@ -8,38 +8,41 @@
 
 ## Android
 
-1. [初期設定](https://github.com/imobile/app-mediation/wiki/AppLovinMax_Android_Integration) を行ってください。
-2. 一度アプリを起動し、SDKの初期化処理を実行した上で弊社営業にご連絡ください。
-3. 弊社営業より広告ユニットIDをお送りします。
-4. 以下のドキュメントを参考に広告表示処理を実装してください。
-    - [バナー](https://github.com/imobile/app-mediation/wiki/AppLovinMax_Android_Banners)
-    - [レクタングル](https://github.com/imobile/app-mediation/wiki/AppLovinMax_Android_MRECs)
-    - [インタースティシャル](https://github.com/imobile/app-mediation/wiki/AppLovinMax_Android_Interstitials)
-    - [リワード](https://github.com/imobile/app-mediation/wiki/AppLovinMax_Android_RewardedAds)
+1. [初期設定](https://dash.applovin.com/documentation/mediation/android/getting-started/integration) を行ってください。
+2. [メディエーションネットワークの追加](https://dash.applovin.com/documentation/mediation/android/mediation-adapters) を行ってください。
+3. 一度アプリを起動し、SDKの初期化処理を実行した上で弊社営業にご連絡ください。
+4. 弊社営業より広告ユニットIDをお送りします。
+5. 以下のドキュメントを参考に広告表示処理を実装してください。
+    - [バナー](https://dash.applovin.com/documentation/mediation/android/getting-started/banners)
+    - [レクタングル](https://dash.applovin.com/documentation/mediation/android/getting-started/mrecs)
+    - [インタースティシャル](https://dash.applovin.com/documentation/mediation/android/getting-started/interstitials)
+    - [リワード](https://dash.applovin.com/documentation/mediation/android/getting-started/rewarded-ads)
 
 - [SDK収集データ一覧](https://github.com/imobile/app-mediation/wiki/AppLovinMax_Android_CollectedData)
 
 ## iOS
 
-1. [初期設定](https://github.com/imobile/app-mediation/wiki/AppLovinMax_iOS_Integration) を行ってください。
-2. 一度アプリを起動し、SDKの初期化処理を実行した上で弊社営業にご連絡ください。
-3. 弊社営業より広告ユニットIDをお送りします。
-4. 以下のドキュメントを参考に広告表示処理を実装してください。
-    - [バナー](https://github.com/imobile/app-mediation/wiki/AppLovinMax_iOS_Banners)
-    - [レクタングル](https://github.com/imobile/app-mediation/wiki/AppLovinMax_iOS_MRECs)
-    - [インタースティシャル](https://github.com/imobile/app-mediation/wiki/AppLovinMax_iOS_Interstitials)
-    - [リワード](https://github.com/imobile/app-mediation/wiki/AppLovinMax_iOS_RewardedAds)
+1. [初期設定](https://dash.applovin.com/documentation/mediation/ios/getting-started/integration) を行ってください。
+2. [メディエーションネットワークの追加](https://dash.applovin.com/documentation/mediation/ios/mediation-adapters) を行ってください。
+3. 一度アプリを起動し、SDKの初期化処理を実行した上で弊社営業にご連絡ください。
+4. 弊社営業より広告ユニットIDをお送りします。
+5. 以下のドキュメントを参考に広告表示処理を実装してください。
+    - [バナー](https://dash.applovin.com/documentation/mediation/ios/getting-started/banners)
+    - [レクタングル](https://dash.applovin.com/documentation/mediation/ios/getting-started/mrecs)
+    - [インタースティシャル](https://dash.applovin.com/documentation/mediation/ios/getting-started/interstitials)
+    - [リワード](https://dash.applovin.com/documentation/mediation/ios/getting-started/rewarded-ads)
 
 - [SKAdNetworkID一覧](https://github.com/imobile/app-mediation/wiki/AppLovinMax_iOS_SKAdNetwork)
 - [SDK収集データ一覧](https://github.com/imobile/app-mediation/wiki/AppLovinMax_iOS_CollectedData)
 
 ## Unity
 
-1. [初期設定](https://github.com/imobile/app-mediation/wiki/AppLovinMax_Unity_Integration) を行ってください。
-2. 一度アプリを起動し、SDKの初期化処理を実行した上で弊社営業にご連絡ください。
-3. 弊社営業より広告ユニットIDをお送りします。
-4. 以下のドキュメントを参考に広告表示処理を実装してください。
-    - [バナー](https://github.com/imobile/app-mediation/wiki/AppLovinMax_Unity_Banners)
-    - [レクタングル](https://github.com/imobile/app-mediation/wiki/AppLovinMax_Unity_MRECs)
-    - [インタースティシャル](https://github.com/imobile/app-mediation/wiki/AppLovinMax_Unity_Interstitials)
-    - [リワード](https://github.com/imobile/app-mediation/wiki/AppLovinMax_Unity_RewardedAds)
+1. [初期設定](https://dash.applovin.com/documentation/mediation/unity/getting-started/integration) を行ってください。
+2. [メディエーションネットワークの追加](https://dash.applovin.com/documentation/mediation/unity/mediation-adapters) を行ってください。
+3. 一度アプリを起動し、SDKの初期化処理を実行した上で弊社営業にご連絡ください。
+4. 弊社営業より広告ユニットIDをお送りします。
+5. 以下のドキュメントを参考に広告表示処理を実装してください。
+    - [バナー](https://dash.applovin.com/documentation/mediation/unity/getting-started/banners)
+    - [レクタングル](https://dash.applovin.com/documentation/mediation/unity/getting-started/mrecs)
+    - [インタースティシャル](https://dash.applovin.com/documentation/mediation/unity/getting-started/interstitials)
+    - [リワード](https://dash.applovin.com/documentation/mediation/unity/getting-started/rewarded-ads)
