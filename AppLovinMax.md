@@ -9,7 +9,7 @@
 ## Android
 
 1. [初期設定](https://dash.applovin.com/documentation/mediation/android/getting-started/integration) を行ってください。
-2. [メディエーションネットワークの追加](https://dash.applovin.com/documentation/mediation/android/mediation-adapters) を行ってください。
+2. [メディエーションアダプタの追加](https://dash.applovin.com/documentation/mediation/android/mediation-adapters) を行ってください。
 3. 一度アプリを起動し、SDKの初期化処理を実行した上で弊社営業にご連絡ください。
 4. 弊社営業より広告ユニットIDをお送りします。
 5. 以下のドキュメントを参考に広告表示処理を実装してください。
@@ -23,7 +23,7 @@
 ## iOS
 
 1. [初期設定](https://dash.applovin.com/documentation/mediation/ios/getting-started/integration) を行ってください。
-2. [メディエーションネットワークの追加](https://dash.applovin.com/documentation/mediation/ios/mediation-adapters) を行ってください。
+2. [メディエーションアダプタの追加](https://dash.applovin.com/documentation/mediation/ios/mediation-adapters) を行ってください。
 3. 一度アプリを起動し、SDKの初期化処理を実行した上で弊社営業にご連絡ください。
 4. 弊社営業より広告ユニットIDをお送りします。
 5. 以下のドキュメントを参考に広告表示処理を実装してください。
@@ -38,7 +38,7 @@
 ## Unity
 
 1. [初期設定](https://dash.applovin.com/documentation/mediation/unity/getting-started/integration) を行ってください。
-2. [メディエーションネットワークの追加](https://dash.applovin.com/documentation/mediation/unity/mediation-adapters) を行ってください。
+2. [メディエーションアダプタの追加](https://dash.applovin.com/documentation/mediation/unity/mediation-adapters) を行ってください。
 3. 一度アプリを起動し、SDKの初期化処理を実行した上で弊社営業にご連絡ください。
 4. 弊社営業より広告ユニットIDをお送りします。
 5. 以下のドキュメントを参考に広告表示処理を実装してください。
