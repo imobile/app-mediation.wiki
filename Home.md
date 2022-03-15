@@ -12,3 +12,7 @@
 - [Android](https://github.com/imobile/app-mediation/wiki/Android)
 - [iOS](https://github.com/imobile/app-mediation/wiki/iOS)
 - [Unity](https://github.com/imobile/app-mediation/wiki/Unity)
+
+## 配信先ネットワークプライバシーポリシー
+
+[配信先ネットワークプライバシーポリシー](https://github.com/imobile/app-mediation/wiki/Privacy_Policy)
