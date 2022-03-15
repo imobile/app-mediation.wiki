@@ -46,3 +46,7 @@
     - [レクタングル](https://dash.applovin.com/documentation/mediation/unity/getting-started/mrecs)
     - [インタースティシャル](https://dash.applovin.com/documentation/mediation/unity/getting-started/interstitials)
     - [リワード](https://dash.applovin.com/documentation/mediation/unity/getting-started/rewarded-ads)
+
+## 配信先ネットワークプライバシーポリシー
+
+[配信先ネットワークプライバシーポリシー](https://github.com/imobile/app-mediation/wiki/Privacy_Policy)
