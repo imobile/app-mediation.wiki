@@ -38,8 +38,18 @@
 3. 以下のドキュメントを参考に広告表示処理を実装してください。
     - [バナー](https://dash.applovin.com/documentation/mediation/unity/getting-started/banners)
     - [レクタングル](https://dash.applovin.com/documentation/mediation/unity/getting-started/mrecs)
-    - [インタースティシャル](https://dash.applovin.com/documentation/mediation/unity/getting-started/interstitials)
+    - [インタースティシャル](https://dash.applovin.com/documentation/mediation/flutter/getting-started/interstitials)
     - [リワード](https://dash.applovin.com/documentation/mediation/unity/getting-started/rewarded-ads)
+
+## Flutter
+
+1. [初期設定](https://dash.applovin.com/documentation/mediation/flutter/getting-started/integration) を行ってください。
+2. メディエーションアダプタの追加を行ってください。 [Android](https://dash.applovin.com/documentation/mediation/flutter/mediation-adapters/android) 、 [iOS](https://dash.applovin.com/documentation/mediation/flutter/mediation-adapters/ios) で別々の作業が必要になります。追加いただくアダプタについては弊社営業からご提案させていただきます。
+3. 以下のドキュメントを参考に広告表示処理を実装してください。
+    - [バナー](https://dash.applovin.com/documentation/mediation/flutter/getting-started/banners)
+    - [レクタングル](https://dash.applovin.com/documentation/mediation/flutter/getting-started/mrecs)
+    - [インタースティシャル](https://dash.applovin.com/documentation/mediation/unity/getting-started/interstitials)
+    - [リワード](https://dash.applovin.com/documentation/mediation/flutter/getting-started/rewarded-ads)
 
 ## 配信先ネットワークプライバシーポリシー
 
