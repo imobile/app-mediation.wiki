@@ -17,3 +17,9 @@
 ## 配信先ネットワークプライバシーポリシー
 
 [配信先ネットワークプライバシーポリシー](https://github.com/imobile/app-mediation/wiki/Privacy_Policy)
+
+## プライバシー設定
+
+※GDPR、CCPAの施行により対象国エンドユーザーの個人データ取り扱いについて、ユーザーから同意を取って頂く必要が御座います。
+
+[GDPRとCCPAの設定](https://support.google.com/admob/answer/10107561?hl=ja&ref_topic=10078980)
