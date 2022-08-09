@@ -17,6 +17,7 @@
     - [リワード](https://dash.applovin.com/documentation/mediation/android/getting-started/rewarded-ads)
 
 - [SDK収集データ一覧](https://github.com/imobile/app-mediation/wiki/AppLovinMax_Android_CollectedData)
+- [GDPR、CCPAの設定](https://dash.applovin.com/documentation/mediation/android/getting-started/privacy)<br>※GDPR、CCPAの施行により対象国エンドユーザーの個人データ取り扱いについて、ユーザーから同意を取って頂く必要が御座います。
 
 ## iOS
 
@@ -30,6 +31,7 @@
 
 - [SKAdNetworkID一覧](https://github.com/imobile/app-mediation/wiki/AppLovinMax_iOS_SKAdNetwork)
 - [SDK収集データ一覧](https://github.com/imobile/app-mediation/wiki/AppLovinMax_iOS_CollectedData)
+- [GDPR、CCPAの設定](https://dash.applovin.com/documentation/mediation/ios/getting-started/privacy)<br>※GDPR、CCPAの施行により対象国エンドユーザーの個人データ取り扱いについて、ユーザーから同意を取って頂く必要が御座います。
 
 ## Unity
 
@@ -41,6 +43,8 @@
     - [インタースティシャル](https://dash.applovin.com/documentation/mediation/flutter/getting-started/interstitials)
     - [リワード](https://dash.applovin.com/documentation/mediation/unity/getting-started/rewarded-ads)
 
+- [GDPR、CCPAの設定](https://dash.applovin.com/documentation/mediation/unity/getting-started/privacy)<br>※GDPR、CCPAの施行により対象国エンドユーザーの個人データ取り扱いについて、ユーザーから同意を取って頂く必要が御座います。
+
 ## Flutter
 
 1. [初期設定](https://dash.applovin.com/documentation/mediation/flutter/getting-started/integration) を行ってください。
@@ -50,6 +54,8 @@
     - [レクタングル](https://dash.applovin.com/documentation/mediation/flutter/getting-started/mrecs)
     - [インタースティシャル](https://dash.applovin.com/documentation/mediation/unity/getting-started/interstitials)
     - [リワード](https://dash.applovin.com/documentation/mediation/flutter/getting-started/rewarded-ads)
+
+- [GDPR、CCPAの設定](https://dash.applovin.com/documentation/mediation/flutter/getting-started/privacy)<br>※GDPR、CCPAの施行により対象国エンドユーザーの個人データ取り扱いについて、ユーザーから同意を取って頂く必要が御座います。
 
 ## 配信先ネットワークプライバシーポリシー
 
