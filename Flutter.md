@@ -25,6 +25,7 @@ AdMob管理画面のメディエーションの設定は弊社側で行います
 - [AppLovin](https://developers.google.com/admob/android/mediation/applovin#step_3_import_the_applovin_sdk_and_adapter)
 - [nend](https://developers.google.com/admob/android/mediation/nend#step_3_import_the_nend_sdk_and_adapter)
 - [ironSource](https://developers.google.com/admob/android/mediation/ironsource?hl=ja#step_3_import_the_ironsource_sdk_and_adapter)
+- [InMobi](https://developers.google.com/admob/android/mediation/inmobi#step_3_import_the_inmobi_sdk_and_adapter)
 
 ### iOS
 
@@ -34,7 +35,7 @@ AdMob管理画面のメディエーションの設定は弊社側で行います
 - [AppLovin](https://developers.google.com/admob/ios/mediation/applovin#step_3_import_the_applovin_sdk_and_adapter)
 - [nend](https://developers.google.com/admob/ios/mediation/nend#step_3_import_the_nend_sdk_and_adapter)
 - [ironSource](https://developers.google.com/admob/ios/mediation/ironsource#step_3_import_the_ironsource_sdk_and_adapter)
-
+- [InMobi](https://developers.google.com/admob/ios/mediation/inmobi#step_3_import_the_inmobi_sdk_and_adapter)
 
 ## 実装
 
