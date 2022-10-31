@@ -39,3 +39,9 @@ https://developers.is.com/ironsource-mobile/general/google-data-safety-questionn
 ## Amazon TAM
 
 https://www.im-mediasolution.com/wp-content/uploads/2022/02/Amazon-Google-Play-Data-Safety-Guidance.pdf
+
+## InMobi
+
+https://www.inmobi.com/privacy-policy
+
+※ "4. WHAT PERSONAL INFORMATION DO WE COLLECT?" に記載があります。
