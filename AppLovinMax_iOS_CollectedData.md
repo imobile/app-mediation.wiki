@@ -39,3 +39,9 @@ https://www.pangleglobal.com/jp/help/doc/5fc6facf1ee5c2001d3f1143
 ## ironSource
 
 https://developers.ironsrc.com/ironsource-mobile/unity/apples-privacy-questionnaire-answers-ironsource/
+
+## InMobi
+
+https://www.inmobi.com/privacy-policy
+
+※ "4. WHAT PERSONAL INFORMATION DO WE COLLECT?" に記載があります。
