@@ -17,12 +17,13 @@ AdMobの広告を表示するためには、Googleの広告SDKを導入する必
 ご利用頂くネットワークについては弊社営業担当からご提案させて頂きます。
 AdMob管理画面のメディエーションの設定は弊社側で行います。
 
-- [i-mobile(英語)](https://developers.google.com/admob/unity/mediation/imobile#step_3_import_the_i-mobile_sdk_and_adapter)
-- [maio(英語)](https://developers.google.com/admob/unity/mediation/maio#step_3_import_the_maio_sdk_and_adapter)
-- [Unity Ads(英語)](https://developers.google.com/admob/unity/mediation/unity#step_3_import_the_unity_sdk_and_adapter)
-- [AppLovin(英語)](https://developers.google.com/admob/unity/mediation/applovin#import)
-- [nend(英語)](https://developers.google.com/admob/unity/mediation/nend#step_3_import_the_nend_sdk_and_adapter)
-- [ironSource(英語)](https://developers.google.com/admob/unity/mediation/ironsource?hl=ja#step_3_import_the_ironsource_sdk_and_adapter)
+- [i-mobile](https://developers.google.com/admob/unity/mediation/imobile#step_3_import_the_i-mobile_sdk_and_adapter)
+- [maio](https://developers.google.com/admob/unity/mediation/maio#step_3_import_the_maio_sdk_and_adapter)
+- [Unity Ads](https://developers.google.com/admob/unity/mediation/unity#step_3_import_the_unity_sdk_and_adapter)
+- [AppLovin](https://developers.google.com/admob/unity/mediation/applovin#import)
+- [nend](https://developers.google.com/admob/unity/mediation/nend#step_3_import_the_nend_sdk_and_adapter)
+- [ironSource](https://developers.google.com/admob/unity/mediation/ironsource?hl=ja#step_3_import_the_ironsource_sdk_and_adapter)
+- [InMobi](https://developers.google.com/admob/unity/mediation/inmobi#step_3_import_the_inmobi_sdk_and_adapter)
 
 ## 実装
 
