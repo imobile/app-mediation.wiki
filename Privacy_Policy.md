@@ -31,3 +31,7 @@ https://developers.is.com/ironsource-mobile/air/ironsource-mobile-privacy-policy
 ## Amazon
 
 https://www.amazon.com/gp/help/customer/display.html/ref=footer_privacy?ie=UTF8&nodeId=468496
+
+## InMobi
+
+https://www.inmobi.com/privacy-policy
