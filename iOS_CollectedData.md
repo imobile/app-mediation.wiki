@@ -43,3 +43,9 @@ https://developers.ironsrc.com/ironsource-mobile/unity/apples-privacy-questionna
 ## Amazon TAM
 
 準備中
+
+## InMobi
+
+https://www.inmobi.com/privacy-policy
+
+※ "4. WHAT PERSONAL INFORMATION DO WE COLLECT?" に記載があります。
