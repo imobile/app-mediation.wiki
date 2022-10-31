@@ -38,6 +38,10 @@ https://partner.dashboard.unity3d.com/skadnetworkids
 
 [AmazonTAM_SKAdNetwork.txt](https://github.com/imobile/app-mediation/files/5640224/AmazonTAM_SKAdNetwork.txt)
 
+## InMobi （SKAdNetwork対応SDK： 9.0.7以上）
+
+https://www.inmobi.com/skadnetworkids.xml
+
 ## 注意
 
 - リストは配信事業者のIDが増えるたびに更新されます。
