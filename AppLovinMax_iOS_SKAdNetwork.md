@@ -28,7 +28,7 @@ https://partner.dashboard.unity3d.com/skadnetworkids
 
 ## Pangle （SKAdNetwork対応SDK： 3.3.6.2以上）
 
-[Pangle_SKAdNetwork.txt](https://github.com/imobile/app-mediation/files/5640352/Pangle_SKAdNetwork.txt)
+[Pangle_SKAdNetwork.txt](https://github.com/imobile/app-mediation/files/11449741/Pangle_SKAdNetwork.txt)
 
 ## ironSource （SKAdNetwork対応SDK： 7.0.0以上）
 
