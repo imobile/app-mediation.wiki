@@ -18,13 +18,13 @@ AdMobの広告を表示するためには、Googleの広告SDKを導入する必
 AdMob管理画面のメディエーションの設定は弊社側で行います。
 
 - [i-mobile](https://developers.google.com/admob/ios/mediation/imobile?hl=en#step_3_import_the_i-mobile_sdk_and_adapter)
-- [maio](https://developers.google.com/admob/ios/mediation/maio#step_3_import_the_maio_sdk_and_adapter)
-- [Unity Ads](https://developers.google.com/admob/ios/mediation/unity#step_3_import_the_unity_ads_sdk_and_adapter)
-- [AppLovin](https://developers.google.com/admob/ios/mediation/applovin#step_3_import_the_applovin_sdk_and_adapter)
-- [nend](https://developers.google.com/admob/ios/mediation/nend#step_3_import_the_nend_sdk_and_adapter)
-- [ironSource](https://developers.google.com/admob/ios/mediation/ironsource#step_3_import_the_ironsource_sdk_and_adapter)
+- [maio](https://developers.google.com/admob/ios/mediation/maio?hl=en#step_3_import_the_maio_sdk_and_adapter)
+- [Unity Ads](https://developers.google.com/admob/ios/mediation/unity?hl=en#step_3_import_the_unity_ads_sdk_and_adapter)
+- [AppLovin](https://developers.google.com/admob/ios/mediation/applovin?hl=en#step_3_import_the_applovin_sdk_and_adapter)
+- [nend](https://developers.google.com/admob/ios/mediation/nend?hl=en#step_3_import_the_nend_sdk_and_adapter)
+- [ironSource](https://developers.google.com/admob/ios/mediation/ironsource?hl=en#step_3_import_the_ironsource_sdk_and_adapter)
 - [Amazon](https://github.com/imobile/app-mediation/wiki/Amazon_iOS) **（※SDK、アダプタの導入だけでなく、プログラムの実装が必要になります）**
-- [InMobi](https://developers.google.com/admob/ios/mediation/inmobi#step_3_import_the_inmobi_sdk_and_adapter)
+- [InMobi](https://developers.google.com/admob/ios/mediation/inmobi?hl=en#step_3_import_the_inmobi_sdk_and_adapter)
 
 ## 実装
 
