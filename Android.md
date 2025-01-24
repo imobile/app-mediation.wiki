@@ -21,10 +21,10 @@ AdMob管理画面のメディエーションの設定は弊社側で行います
 - [maio](https://developers.google.com/admob/android/mediation/maio?hl=en#step_3_import_the_maio_sdk_and_adapter)
 - [Unity Ads](https://developers.google.com/admob/android/mediation/unity?hl=en#step_3_import_the_unity_ads_sdk_and_adapter)
 - [AppLovin](https://developers.google.com/admob/android/mediation/applovin?hl=en#step_3_import_the_applovin_sdk_and_adapter)
-- [nend](https://developers.google.com/admob/android/mediation/nend?hl=en#step_3_import_the_nend_sdk_and_adapter)
 - [ironSource](https://developers.google.com/admob/android/mediation/ironsource?hl=en#step_3_import_the_ironsource_sdk_and_adapter)
 - [Amazon](https://github.com/imobile/app-mediation/wiki/Amazon_Android) **（※SDK、アダプタの導入だけでなく、プログラムの実装が必要になります）**
 - [InMobi](https://developers.google.com/admob/android/mediation/inmobi?hl=en#step_3_import_the_inmobi_sdk_and_adapter)
+- [Pangle](https://developers.google.com/admob/android/mediation/pangle?hl=en#step_3_import_the_pangle_sdk_and_adapter)
 
 ## 実装
 
