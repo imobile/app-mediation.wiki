@@ -21,9 +21,9 @@ AdMob管理画面のメディエーションの設定は弊社側で行います
 - [maio](https://developers.google.com/admob/unity/mediation/maio#step_3_import_the_maio_sdk_and_adapter)
 - [Unity Ads](https://developers.google.com/admob/unity/mediation/unity#step_3_import_the_unity_sdk_and_adapter)
 - [AppLovin](https://developers.google.com/admob/unity/mediation/applovin#import)
-- [nend](https://developers.google.com/admob/unity/mediation/nend#step_3_import_the_nend_sdk_and_adapter)
 - [ironSource](https://developers.google.com/admob/unity/mediation/ironsource?hl=ja#step_3_import_the_ironsource_sdk_and_adapter)
 - [InMobi](https://developers.google.com/admob/unity/mediation/inmobi#step_3_import_the_inmobi_sdk_and_adapter)
+- [Pangle](https://developers.google.com/admob/unity/mediation/pangle)
 
 ## 実装
 
