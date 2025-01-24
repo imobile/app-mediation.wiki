@@ -23,9 +23,9 @@ AdMob管理画面のメディエーションの設定は弊社側で行います
 - [maio](https://developers.google.com/admob/android/mediation/maio#step_3_import_the_maio_sdk_and_adapter)
 - [Unity Ads](https://developers.google.com/admob/android/mediation/unity#step_3_import_the_unity_ads_sdk_and_adapter)
 - [AppLovin](https://developers.google.com/admob/android/mediation/applovin#step_3_import_the_applovin_sdk_and_adapter)
-- [nend](https://developers.google.com/admob/android/mediation/nend#step_3_import_the_nend_sdk_and_adapter)
 - [ironSource](https://developers.google.com/admob/android/mediation/ironsource?hl=ja#step_3_import_the_ironsource_sdk_and_adapter)
 - [InMobi](https://developers.google.com/admob/android/mediation/inmobi#step_3_import_the_inmobi_sdk_and_adapter)
+- [Pangle](https://developers.google.com/admob/android/mediation/pangle#step_3_import_the_pangle_sdk_and_adapter)
 
 ### iOS
 
@@ -36,6 +36,7 @@ AdMob管理画面のメディエーションの設定は弊社側で行います
 - [nend](https://developers.google.com/admob/ios/mediation/nend#step_3_import_the_nend_sdk_and_adapter)
 - [ironSource](https://developers.google.com/admob/ios/mediation/ironsource#step_3_import_the_ironsource_sdk_and_adapter)
 - [InMobi](https://developers.google.com/admob/ios/mediation/inmobi#step_3_import_the_inmobi_sdk_and_adapter)
+- [Pangle](https://developers.google.com/admob/ios/mediation/pangle#step_3_import_the_pangle_sdk_and_adapter)
 
 ## 実装
 
