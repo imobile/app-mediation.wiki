@@ -17,13 +17,13 @@ AdMobの広告を表示するためには、Googleの広告SDKを導入する必
 ご利用頂くネットワークについては弊社営業担当からご提案させて頂きます。
 AdMob管理画面のメディエーションの設定は弊社側で行います。
 
-- [i-mobile](https://developers.google.com/admob/unity/mediation/imobile#step_3_import_the_i-mobile_sdk_and_adapter)
-- [maio](https://developers.google.com/admob/unity/mediation/maio#step_3_import_the_maio_sdk_and_adapter)
-- [Unity Ads](https://developers.google.com/admob/unity/mediation/unity#step_3_import_the_unity_sdk_and_adapter)
-- [AppLovin](https://developers.google.com/admob/unity/mediation/applovin#import)
-- [ironSource](https://developers.google.com/admob/unity/mediation/ironsource?hl=ja#step_3_import_the_ironsource_sdk_and_adapter)
-- [InMobi](https://developers.google.com/admob/unity/mediation/inmobi#step_3_import_the_inmobi_sdk_and_adapter)
-- [Pangle](https://developers.google.com/admob/unity/mediation/pangle)
+- [i-mobile](https://developers.google.com/admob/unity/mediation/imobile#step_3)
+- [maio](https://developers.google.com/admob/unity/mediation/maio#step_3)
+- [Unity Ads](https://developers.google.com/admob/unity/mediation/unity#step_3)
+- [AppLovin](https://developers.google.com/admob/unity/mediation/applovin#step_3)
+- [ironSource](https://developers.google.com/admob/unity/mediation/ironsource?hl=ja#step_3)
+- [InMobi](https://developers.google.com/admob/unity/mediation/inmobi#step_3)
+- [Pangle](https://developers.google.com/admob/unity/mediation/pangle#step_3)
 
 ## 実装
 
