@@ -25,6 +25,11 @@ AdMob管理画面のメディエーションの設定は弊社側で行います
 - [Amazon](https://github.com/imobile/app-mediation/wiki/Amazon_Android) **（※SDK、アダプタの導入だけでなく、プログラムの実装が必要になります）**
 - [InMobi](https://developers.google.com/admob/android/mediation/inmobi?hl=en#step_3_import_the_inmobi_sdk_and_adapter)
 - [Pangle](https://developers.google.com/admob/android/mediation/pangle?hl=en#step_3_import_the_pangle_sdk_and_adapter)
+- [Moloco](https://developers.google.com/admob/android/mediation/moloco?hl=ja#step_3)
+- [Liftoff](https://developers.google.com/admob/android/mediation/liftoff-monetize?hl=ja#step_3)
+- [Mintegral](https://developers.google.com/admob/android/mediation/mintegral?hl=ja#step_3_import_the_mintegral_sdk_and_adapter)
+- [LINE](https://developers.google.com/admob/ios/mediation/line?hl=ja#step_3_import_the_line_ads_network_sdk_and_adapter)
+- [DT Exchange](https://developers.google.com/admob/ios/mediation/dt-exchange?hl=ja#step_3_import_the_dt_sdk_and_adapter)
 
 ## 実装
 
