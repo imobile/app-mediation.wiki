@@ -462,3 +462,21 @@ video.unrulymedia.com, 115018688080045007, RESELLER
 pangleglobal.com, <7044>, DIRECT
 pubmatic.com, 161490, RESELLER, 5d62403b186f2ace
 ```
+
+## Liftoff
+
+[app-ads.txt](https://github.com/user-attachments/files/22039915/app-ads.txt)
+
+## Mintegral
+
+[app-ads.txt](https://github.com/user-attachments/files/22039923/app-ads.txt)
+
+## Pubmatic
+
+```
+pubmatic.com, 166650, DIRECT, 5d62403b186f2ace
+```
+
+## DT Exchange
+
+https://developer.digitalturbine.com/hc/en-us/articles/360009975198-app-ads-txt#:~:text=ads.txt%20file-,How%20to%20List%20DT%20Direct%20and%20DT%20Resellers,-Important
