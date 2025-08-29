@@ -42,6 +42,22 @@ https://partner.dashboard.unity3d.com/skadnetworkids
 
 https://www.inmobi.com/skadnetworkids.xml
 
+## Moloco
+
+[Moloco_SKAdNetwork.txt](https://github.com/user-attachments/files/22040648/Moloco_SKAdNetwork.txt)
+
+## Liftoff
+
+https://support.vungle.com/hc/en-us/articles/360002925791-Integrate-Vungle-SDK-for-iOS#h_01GWQTCFD182A6NRBT9PZ96FXY
+
+## LINE
+
+https://adsnetwork-docs.linebiz.com/fivesdk-ios/advanced/sk-ad-network.html
+
+## DT Exchange
+
+https://developer.digitalturbine.com/hc/en-us/articles/360010915618-Integrating-the-iOS-SDK#01HRY22K18EWB6YPWM7F5HHHNN:~:text=%C2%A0info.plist-,SKAdNetwork%20ID%E3%81%AE%E5%8F%96%E5%BE%97,-DT%E3%81%8A%E3%82%88%E3%81%B3DT
+
 ## 注意
 
 - リストは配信事業者のIDが増えるたびに更新されます。
