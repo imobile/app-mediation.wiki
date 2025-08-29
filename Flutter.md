@@ -26,6 +26,11 @@ AdMob管理画面のメディエーションの設定は弊社側で行います
 - [ironSource](https://developers.google.com/admob/android/mediation/ironsource?hl=ja#step_3_import_the_ironsource_sdk_and_adapter)
 - [InMobi](https://developers.google.com/admob/android/mediation/inmobi#step_3_import_the_inmobi_sdk_and_adapter)
 - [Pangle](https://developers.google.com/admob/android/mediation/pangle#step_3_import_the_pangle_sdk_and_adapter)
+- [Moloco](https://developers.google.com/admob/android/mediation/moloco?hl=ja#step_3)
+- [Liftoff](https://developers.google.com/admob/android/mediation/liftoff-monetize?hl=ja#step_3)
+- [Mintegral](https://developers.google.com/admob/android/mediation/mintegral?hl=ja#step_3_import_the_mintegral_sdk_and_adapter)
+- [LINE](https://developers.google.com/admob/android/mediation/line?hl=ja#step_3_import_the_line_ads_network_sdk_and_adapter)
+- [DT Exchange](https://developers.google.com/admob/android/mediation/dt-exchange?hl=ja#step_3_import_the_dt_sdk_and_adapter)
 
 ### iOS
 
@@ -36,6 +41,11 @@ AdMob管理画面のメディエーションの設定は弊社側で行います
 - [ironSource](https://developers.google.com/admob/ios/mediation/ironsource#step_3_import_the_ironsource_sdk_and_adapter)
 - [InMobi](https://developers.google.com/admob/ios/mediation/inmobi#step_3_import_the_inmobi_sdk_and_adapter)
 - [Pangle](https://developers.google.com/admob/ios/mediation/pangle#step_3_import_the_pangle_sdk_and_adapter)
+- [Moloco](https://developers.google.com/admob/ios/mediation/moloco?hl=ja#step_3)
+- [Liftoff](https://developers.google.com/admob/ios/mediation/liftoff-monetize?hl=ja#step_3)
+- [Mintegral](https://developers.google.com/admob/ios/mediation/mintegral?hl=ja#step_3_import_the_mintegral_sdk_and_adapter)
+- [LINE](https://developers.google.com/admob/ios/mediation/line?hl=ja#step_3_import_the_line_ads_network_sdk_and_adapter)
+- [DT Exchange](https://developers.google.com/admob/ios/mediation/dt-exchange?hl=ja#step_3_import_the_dt_sdk_and_adapter)
 
 ## 実装
 
