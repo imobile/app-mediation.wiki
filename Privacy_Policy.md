@@ -54,8 +54,8 @@ https://pubmatic.co.jp/legal/privacy-policy-jp/
 
 ## LINE
 
-https://www.linebiz.com/jp-en/terms-and-policies/line-ads-network/sdk-license/
-https://www.lycbiz.com/jp/terms-and-policies/line-ads-network/
+- https://www.linebiz.com/jp-en/terms-and-policies/line-ads-network/sdk-license/
+- https://www.lycbiz.com/jp/terms-and-policies/line-ads-network/
 
 ## DT Exchange
 
