@@ -49,3 +49,23 @@ https://developers.ironsrc.com/ironsource-mobile/unity/apples-privacy-questionna
 https://www.inmobi.com/privacy-policy
 
 ※ "4. WHAT PERSONAL INFORMATION DO WE COLLECT?" に記載があります。
+
+## Moloco
+
+https://www.moloco.com/privacy-policy
+
+## Liftoff
+
+https://liftoff.io/ja/privacy-policy/
+
+## Mintegral
+
+https://www.mintegral.com/en/privacy#:~:text=3.%20Information%20We%20May%20Collect%20From%20Users
+
+## LINE
+
+https://adsnetwork-docs.linebiz.com/fivesdk-ios/store-release/app-store-disclosure.html
+
+# DT Exchange
+
+https://developer.digitalturbine.com/hc/en-us/articles/360015621697-Apple-s-App-Privacy-Details
