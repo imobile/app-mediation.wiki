@@ -35,3 +35,28 @@ https://www.amazon.com/gp/help/customer/display.html/ref=footer_privacy?ie=UTF8&
 ## InMobi
 
 https://www.inmobi.com/privacy-policy
+
+## Moloco
+
+https://www.moloco.com/ja/privacy-policy
+
+## Liftoff
+
+https://liftoff.io/ja/privacy-policy/
+
+## Mintegral
+
+https://www.mintegral.com/jp/privacy
+
+## Pubmatic
+
+https://pubmatic.co.jp/legal/privacy-policy-jp/
+
+## LINE
+
+https://www.linebiz.com/jp-en/terms-and-policies/line-ads-network/sdk-license/
+https://www.lycbiz.com/jp/terms-and-policies/line-ads-network/
+
+## DT Exchange
+
+https://www.digitalturbine.com/legal/dt-clients-privacy-policy
