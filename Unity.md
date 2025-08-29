@@ -24,6 +24,11 @@ AdMob管理画面のメディエーションの設定は弊社側で行います
 - [ironSource](https://developers.google.com/admob/unity/mediation/ironsource?hl=ja#step_3)
 - [InMobi](https://developers.google.com/admob/unity/mediation/inmobi#step_3)
 - [Pangle](https://developers.google.com/admob/unity/mediation/pangle#step_3)
+- [Moloco](https://developers.google.com/admob/unity/mediation/moloco?hl=ja#step-3)
+- [Liftoff](https://developers.google.com/admob/unity/mediation/liftoff-monetize?hl=ja#step_3)
+- [Mintegral](https://developers.google.com/admob/unity/mediation/mintegral?hl=ja#step_3)
+- [LINE](https://developers.google.com/admob/unity/mediation/line?hl=ja#step_3)
+- [DT Exchange](https://developers.google.com/admob/unity/mediation/dt-exchange?hl=ja#step_3)
 
 ## 実装
 
