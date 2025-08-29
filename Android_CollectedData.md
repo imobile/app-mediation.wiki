@@ -44,3 +44,23 @@ https://www.im-mediasolution.com/wp-content/uploads/2022/02/Amazon-Google-Play-D
 https://www.inmobi.com/privacy-policy
 
 ※ "4. WHAT PERSONAL INFORMATION DO WE COLLECT?" に記載があります。
+
+## Moloco
+
+https://www.moloco.com/privacy-policy
+
+## Liftoff
+
+https://liftoff.io/ja/privacy-policy/
+
+## Mintegral
+
+https://www.mintegral.com/en/privacy#:~:text=3.%20Information%20We%20May%20Collect%20From%20Users
+
+## LINE
+
+https://adsnetwork-docs.linebiz.com/fivesdk-android/store-release/google-play-data-safety.html
+
+## DT Exchange
+
+https://developer.digitalturbine.com/hc/en-us/articles/6837837795741-Google-Data-Safety-Form
