@@ -28,8 +28,8 @@ AdMob管理画面のメディエーションの設定は弊社側で行います
 - [Moloco](https://developers.google.com/admob/android/mediation/moloco?hl=ja#step_3)
 - [Liftoff](https://developers.google.com/admob/android/mediation/liftoff-monetize?hl=ja#step_3)
 - [Mintegral](https://developers.google.com/admob/android/mediation/mintegral?hl=ja#step_3_import_the_mintegral_sdk_and_adapter)
-- [LINE](https://developers.google.com/admob/ios/mediation/line?hl=ja#step_3_import_the_line_ads_network_sdk_and_adapter)
-- [DT Exchange](https://developers.google.com/admob/ios/mediation/dt-exchange?hl=ja#step_3_import_the_dt_sdk_and_adapter)
+- [LINE](https://developers.google.com/admob/android/mediation/line?hl=ja#step_3_import_the_line_ads_network_sdk_and_adapter)
+- [DT Exchange](https://developers.google.com/admob/android/mediation/dt-exchange?hl=ja#step_3_import_the_dt_sdk_and_adapter)
 
 ## 実装
 
