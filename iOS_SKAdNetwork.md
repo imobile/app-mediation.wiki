@@ -50,6 +50,10 @@ https://www.inmobi.com/skadnetworkids.xml
 
 https://support.vungle.com/hc/en-us/articles/360002925791-Integrate-Vungle-SDK-for-iOS#h_01GWQTCFD182A6NRBT9PZ96FXY
 
+## Mintegral
+
+https://dev.mintegral.com/skadnetworkids.xml
+
 ## LINE
 
 https://adsnetwork-docs.linebiz.com/fivesdk-ios/advanced/sk-ad-network.html
