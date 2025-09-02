@@ -66,6 +66,6 @@ https://www.mintegral.com/en/privacy#:~:text=3.%20Information%20We%20May%20Colle
 
 https://adsnetwork-docs.linebiz.com/fivesdk-ios/store-release/app-store-disclosure.html
 
-# DT Exchange
+## DT Exchange
 
 https://developer.digitalturbine.com/hc/en-us/articles/360015621697-Apple-s-App-Privacy-Details
