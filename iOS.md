@@ -22,7 +22,6 @@ AdMob管理画面のメディエーションの設定は弊社側で行います
 - [Unity Ads](https://developers.google.com/admob/ios/mediation/unity?hl=en#step_3_import_the_unity_ads_sdk_and_adapter)
 - [AppLovin](https://developers.google.com/admob/ios/mediation/applovin?hl=en#step_3_import_the_applovin_sdk_and_adapter)
 - [ironSource](https://developers.google.com/admob/ios/mediation/ironsource?hl=en#step_3_import_the_ironsource_sdk_and_adapter)
-- [Amazon](https://github.com/imobile/app-mediation/wiki/Amazon_iOS) **（※SDK、アダプタの導入だけでなく、プログラムの実装が必要になります）**
 - [InMobi](https://developers.google.com/admob/ios/mediation/inmobi?hl=en#step_3_import_the_inmobi_sdk_and_adapter)
 - [Pangle](https://developers.google.com/admob/ios/mediation/pangle?hl=en#step_3_import_the_pangle_sdk_and_adapter)
 - [Moloco](https://developers.google.com/admob/ios/mediation/moloco?hl=ja#step_3)
