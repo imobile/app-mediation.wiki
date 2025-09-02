@@ -20,10 +20,6 @@ https://unity3d.com/legal/privacy-policy
 
 https://www.i-mobile.co.jp/privacy.html
 
-## nend
-
-https://www.fancs.com/privacy
-
 ## ironSource
 
 https://developers.is.com/ironsource-mobile/air/ironsource-mobile-privacy-policy/
