@@ -40,10 +40,6 @@ https://www.pangleglobal.com/jp/help/doc/5fc6facf1ee5c2001d3f1143
 
 https://developers.ironsrc.com/ironsource-mobile/unity/apples-privacy-questionnaire-answers-ironsource/
 
-## Amazon TAM
-
-準備中
-
 ## InMobi
 
 https://www.inmobi.com/privacy-policy
