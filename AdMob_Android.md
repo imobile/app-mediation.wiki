@@ -1,26 +1,34 @@
-# AdMobメディエーション導入マニュアル (Android)
+# AdMob導入マニュアル(Android)
 
-**本ドキュメントはアイモバイルにAdMobの運用/管理を任せる場合の導入マニュアルです。**
-**ご自身で運用/管理される場合は [Google社の公式ドキュメント](https://developers.google.com/admob?hl=ja) をご参照ください。**
+**※本ドキュメントは、アイモバイルにAdMobの運用・管理を任せていただく際のマニュアルになります。**
+**ご自身で運用・管理される場合は、 [AdMobの公式ヘルプページ](https://developers.google.com/admob/android/mediation/imobile?hl=ja) を参照してください。
 
 ## 広告SDK導入
 
-AdMobの広告を表示するにはGoogleの広告SDKを導入する必要があります。
+AdMobの広告を表示するためには、Googleの広告SDKを導入する必要があります。
 下記リンク先の手順にしたがってSDKを導入してください。
 
-- [スタートガイド (英語)](https://developers.google.com/admob/android/quick-start)
+- [スタートガイド](https://developers.google.com/admob/android/quick-start?hl=ja)
 
 ## 各ネットワークのSDK・アダプター導入
 
 利用するネットワークに応じたSDK・アダプターを導入する必要があります。
 下記リンク先の手順にしたがってSDK・アダプターを導入してください。
-利用するネットワークについては弊社営業担当からご提案させていただきます。
+ご利用頂くネットワークについては弊社営業担当からご提案させて頂きます。
+AdMob管理画面のメディエーションの設定は弊社側で行います。
 
-- [i-mobile (英語)](https://developers.google.com/admob/android/mediation/imobile#step_3_import_the_i-mobile_sdk_and_adapter)
-- [maio (英語)](https://developers.google.com/admob/android/mediation/maio#step_3_import_the_maio_sdk_and_adapter)
-- [Unity Ads (英語)](https://developers.google.com/admob/android/mediation/unity#step_3_import_the_unity_ads_sdk_and_adapter)
-- [AppLovin (英語)](https://developers.google.com/admob/android/mediation/applovin#step_3_import_the_applovin_sdk_and_adapter)
-- [Amazon](https://github.com/imobile/app-mediation/wiki/AdMob_Android_Amazon)
+- [i-mobile](https://developers.google.com/admob/android/mediation/imobile?hl=ja#step_3_import_the_i-mobile_sdk_and_adapter)
+- [maio](https://developers.google.com/admob/android/mediation/maio?hl=ja#step_3_import_the_maio_sdk_and_adapter)
+- [AppLovin](https://developers.google.com/admob/android/mediation/applovin?hl=ja#step_3_import_the_applovin_sdk_and_adapter)
+- [DT Exchange](https://developers.google.com/admob/android/mediation/dt-exchange?hl=ja#step_3_import_the_dt_sdk_and_adapter)
+- [InMobi](https://developers.google.com/admob/android/mediation/inmobi?hl=ja#step_3_import_the_inmobi_sdk_and_adapter)
+- [ironSource](https://developers.google.com/admob/android/mediation/ironsource?hl=ja#step_3_import_the_ironsource_sdk_and_adapter)
+- [Liftoff](https://developers.google.com/admob/android/mediation/liftoff-monetize?hl=ja#step_3)
+- [LINE](https://developers.google.com/admob/android/mediation/line?hl=ja#step_3_import_the_line_ads_network_sdk_and_adapter)
+- [Mintegral](https://developers.google.com/admob/android/mediation/mintegral?hl=ja#step_3_import_the_mintegral_sdk_and_adapter)
+- [Moloco](https://developers.google.com/admob/android/mediation/moloco?hl=ja#step_3)
+- [Pangle](https://developers.google.com/admob/android/mediation/pangle?hl=ja#step_3_import_the_pangle_sdk_and_adapter)
+- [Unity Ads](https://developers.google.com/admob/android/mediation/unity?hl=ja#step_3_import_the_unity_ads_sdk_and_adapter)
 
 ## 実装
 
@@ -29,38 +37,27 @@ AdMobの広告を表示するにはGoogleの広告SDKを導入する必要があ
 ### バナー広告
 
 - [実装手順](https://developers.google.com/admob/android/banner)
-- [サンプル (Java)](https://github.com/googleads/googleads-mobile-android-examples/tree/master/java/admob/BannerExample)
-- [サンプル (Kotlin)](https://github.com/googleads/googleads-mobile-android-examples/tree/master/kotlin/admob/BannerExample)
+- [サンプル(Java)](https://github.com/googleads/googleads-mobile-android-examples/tree/master/java/admob/BannerExample)
+- [サンプル(Kotlin)](https://github.com/googleads/googleads-mobile-android-examples/tree/master/kotlin/admob/BannerExample)
 
 ### インタースティシャル広告
 
 - [実装手順](https://developers.google.com/admob/android/interstitial)
-- [サンプル (Java)](https://github.com/googleads/googleads-mobile-android-examples/tree/master/java/admob/InterstitialExample)
-- [サンプル (Kotlin)](https://github.com/googleads/googleads-mobile-android-examples/tree/master/kotlin/admob/InterstitialExample)
+- [サンプル(Java)](https://github.com/googleads/googleads-mobile-android-examples/tree/master/java/admob/InterstitialExample)
+- [サンプル(Kotlin)](https://github.com/googleads/googleads-mobile-android-examples/tree/master/kotlin/admob/InterstitialExample)
 
 ### ネイティブ広告
 
 - [実装手順](https://developers.google.com/admob/android/native/start)
-- [サンプル (Java)](https://github.com/googleads/googleads-mobile-android-examples/tree/master/java/admob/NativeAdvancedExample)
-- [サンプル (Kotlin)](https://github.com/googleads/googleads-mobile-android-examples/tree/master/kotlin/admob/NativeAdvancedExample)
+- [サンプル(Java)](https://github.com/googleads/googleads-mobile-android-examples/tree/master/java/admob/NativeAdvancedExample)
+- [サンプル(Kotlin)](https://github.com/googleads/googleads-mobile-android-examples/tree/master/kotlin/admob/NativeAdvancedExample)
 
 ### 動画リワード広告
 
 - [実装手順](https://developers.google.com/admob/android/rewarded-video)
-- [サンプル (Java)](https://github.com/googleads/googleads-mobile-android-examples/tree/master/java/admob/RewardedVideoExample)
-- [サンプル (Kotlin)](https://github.com/googleads/googleads-mobile-android-examples/tree/master/kotlin/admob/RewardedVideoExample)
+- [サンプル(Java)](https://github.com/googleads/googleads-mobile-android-examples/tree/master/java/admob/RewardedVideoExample)
+- [サンプル(Kotlin)](https://github.com/googleads/googleads-mobile-android-examples/tree/master/kotlin/admob/RewardedVideoExample)
 
-## Ad Manager (Adx) から移行する際の注意点
+## SDK収集データ一覧
 
-AdMobとAd Manager (Adx) の実装方法には一部で違いがあります。
-お問い合わせの多い点についてまとめましたので、Ad Managerから移行される方はご注意ください。
-
-### AdMobには個々のアプリにIDが存在する
-
-Ad Managerでは `AndroidManifest.xml` に [Ad Managerであることを示す固定値を記載する](https://developers.google.com/ad-manager/mobile-ads-sdk/android/quick-start?#update_your_androidmanifestxml) 必要がありました。
-AdMobでは同じ領域に [アプリIDを記載する](https://developers.google.com/admob/android/quick-start?#update_your_androidmanifestxml) 必要があります。
-Ad Managerのような固定値ではなく、アプリごとに異なる値になりますのでご注意ください。
-
-### AdMobではSDKの初期化処理が必要になる
-
-AdMobでは広告表示の前に `MobileAds.initialize()` メソッドを呼び出して、 [SDKを初期化する](https://developers.google.com/admob/android/quick-start#initialize_mobile_ads_sdk) 必要があります。
+- [SDK収集データ一覧](https://github.com/imobile/app-mediation/wiki/Android_CollectedData)
