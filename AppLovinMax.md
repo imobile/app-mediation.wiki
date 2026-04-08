@@ -1,61 +1,57 @@
-# AppLovin MAXメディエーション導入マニュアル
+# AppLovin MAX導入マニュアル
 
 本ドキュメントはアイモバイルが提供するAppLovin MAXの実装マニュアルになります。
 
-## App-ads.txtの設置
+## app-ads.txtの設置
 
-[ストアの開発元URLとして登録されているサイトにApp-ads.txtを設置してください](https://github.com/imobile/app-mediation/wiki/AppLovinMax_App_ads_txt)。
+ストアに掲載している開発元のサイトに[app-ads.txt](https://github.com/imobile/app-mediation/wiki/App_ads_txt)を設置してください。
 
 ## Android
 
-1. [初期設定](https://dash.applovin.com/documentation/mediation/android/getting-started/integration) を行ってください。
-2. [メディエーションアダプタの追加](https://dash.applovin.com/documentation/mediation/android/mediation-adapters) を行ってください。追加いただくアダプタについては弊社営業からご提案させていただきます。
+1. [初期設定](https://support.axon.ai/en/max/android/overview/integration) を行ってください。
+2. [メディエーションアダプタの追加](https://support.axon.ai/en/max/android/preparing-mediated-networks) を行ってください。追加いただくアダプタについては弊社営業からご提案させていただきます。
 3. 以下のドキュメントを参考に広告表示処理を実装してください。
-    - [バナー](https://dash.applovin.com/documentation/mediation/android/getting-started/banners)
-    - [レクタングル](https://dash.applovin.com/documentation/mediation/android/getting-started/mrecs)
-    - [インタースティシャル](https://dash.applovin.com/documentation/mediation/android/getting-started/interstitials)
-    - [リワード](https://dash.applovin.com/documentation/mediation/android/getting-started/rewarded-ads)
+    - [バナー／レクタングル](https://support.axon.ai/en/max/android/ad-formats/banner-and-mrec-ads)
+    - [インタースティシャル](https://support.axon.ai/en/max/android/ad-formats/interstitial-ads)
+    - [リワード](https://support.axon.ai/en/max/android/ad-formats/rewarded-ads)
 
-- [SDK収集データ一覧](https://github.com/imobile/app-mediation/wiki/AppLovinMax_Android_CollectedData)
-- [GDPR、CCPAの設定](https://dash.applovin.com/documentation/mediation/android/getting-started/privacy)<br>※GDPR、CCPAの施行により対象国エンドユーザーの個人データ取り扱いについて、ユーザーから同意を取って頂く必要が御座います。
+- [SDK収集データ一覧](https://github.com/imobile/app-mediation/wiki/Android_CollectedData)
+- [GDPR、CCPAの設定](https://support.axon.ai/en/max/android/overview/privacy)<br>※GDPR、CCPAの施行により対象国エンドユーザーの個人データ取り扱いについて、ユーザーから同意を取って頂く必要が御座います。
 
 ## iOS
 
-1. [初期設定](https://dash.applovin.com/documentation/mediation/ios/getting-started/integration) を行ってください。
-2. [メディエーションアダプタの追加](https://dash.applovin.com/documentation/mediation/ios/mediation-adapters) を行ってください。追加いただくアダプタについては弊社営業からご提案させていただきます。
+1. [初期設定](https://support.axon.ai/en/max/ios/overview/integration) を行ってください。
+2. [メディエーションアダプタの追加](https://support.axon.ai/en/max/ios/preparing-mediated-networks) を行ってください。追加いただくアダプタについては弊社営業からご提案させていただきます。
 3. 以下のドキュメントを参考に広告表示処理を実装してください。
-    - [バナー](https://dash.applovin.com/documentation/mediation/ios/getting-started/banners)
-    - [レクタングル](https://dash.applovin.com/documentation/mediation/ios/getting-started/mrecs)
-    - [インタースティシャル](https://dash.applovin.com/documentation/mediation/ios/getting-started/interstitials)
-    - [リワード](https://dash.applovin.com/documentation/mediation/ios/getting-started/rewarded-ads)
+    - [バナー／レクタングル](https://support.axon.ai/en/max/ios/ad-formats/banner-and-mrec-ads)
+    - [インタースティシャル](https://support.axon.ai/en/max/ios/ad-formats/interstitial-ads)
+    - [リワード](https://support.axon.ai/en/max/ios/ad-formats/rewarded-ads)
 
-- [SKAdNetworkID一覧](https://github.com/imobile/app-mediation/wiki/AppLovinMax_iOS_SKAdNetwork)
-- [SDK収集データ一覧](https://github.com/imobile/app-mediation/wiki/AppLovinMax_iOS_CollectedData)
-- [GDPR、CCPAの設定](https://dash.applovin.com/documentation/mediation/ios/getting-started/privacy)<br>※GDPR、CCPAの施行により対象国エンドユーザーの個人データ取り扱いについて、ユーザーから同意を取って頂く必要が御座います。
+- [SKAdNetworkID一覧](https://github.com/imobile/app-mediation/wiki/iOS_SKAdNetwork)
+- [SDK収集データ一覧](https://github.com/imobile/app-mediation/wiki/iOS_CollectedData)
+- [GDPR、CCPAの設定](https://support.axon.ai/en/max/ios/overview/privacy)<br>※GDPR、CCPAの施行により対象国エンドユーザーの個人データ取り扱いについて、ユーザーから同意を取って頂く必要が御座います。
 
 ## Unity
 
-1. [初期設定](https://dash.applovin.com/documentation/mediation/unity/getting-started/integration) を行ってください。
-2. [メディエーションアダプタの追加](https://dash.applovin.com/documentation/mediation/unity/mediation-adapters) を行ってください。追加いただくアダプタについては弊社営業からご提案させていただきます。
+1. [初期設定](https://support.axon.ai/en/max/unity/overview/integration) を行ってください。
+2. [メディエーションアダプタの追加](https://support.axon.ai/en/max/unity/preparing-mediated-networks) を行ってください。追加いただくアダプタについては弊社営業からご提案させていただきます。
 3. 以下のドキュメントを参考に広告表示処理を実装してください。
-    - [バナー](https://dash.applovin.com/documentation/mediation/unity/getting-started/banners)
-    - [レクタングル](https://dash.applovin.com/documentation/mediation/unity/getting-started/mrecs)
-    - [インタースティシャル](https://dash.applovin.com/documentation/mediation/flutter/getting-started/interstitials)
-    - [リワード](https://dash.applovin.com/documentation/mediation/unity/getting-started/rewarded-ads)
+    - [バナー／レクタングル](https://support.axon.ai/en/max/unity/ad-formats/banner-and-mrec-ads)
+    - [インタースティシャル](https://support.axon.ai/en/max/unity/ad-formats/interstitial-ads)
+    - [リワード](https://support.axon.ai/en/max/unity/ad-formats/rewarded-ads)
 
-- [GDPR、CCPAの設定](https://dash.applovin.com/documentation/mediation/unity/getting-started/privacy)<br>※GDPR、CCPAの施行により対象国エンドユーザーの個人データ取り扱いについて、ユーザーから同意を取って頂く必要が御座います。
+- [GDPR、CCPAの設定](https://support.axon.ai/en/max/unity/overview/privacy)<br>※GDPR、CCPAの施行により対象国エンドユーザーの個人データ取り扱いについて、ユーザーから同意を取って頂く必要が御座います。
 
 ## Flutter
 
-1. [初期設定](https://dash.applovin.com/documentation/mediation/flutter/getting-started/integration) を行ってください。
-2. メディエーションアダプタの追加を行ってください。 [Android](https://dash.applovin.com/documentation/mediation/flutter/mediation-adapters/android) 、 [iOS](https://dash.applovin.com/documentation/mediation/flutter/mediation-adapters/ios) で別々の作業が必要になります。追加いただくアダプタについては弊社営業からご提案させていただきます。
+1. [初期設定](https://support.axon.ai/en/max/flutter/overview/integration) を行ってください。
+2. [メディエーションアダプタの追加](https://support.axon.ai/en/max/flutter/preparing-mediated-networks)を行ってください。追加いただくアダプタについては弊社営業からご提案させていただきます。
 3. 以下のドキュメントを参考に広告表示処理を実装してください。
-    - [バナー](https://dash.applovin.com/documentation/mediation/flutter/getting-started/banners)
-    - [レクタングル](https://dash.applovin.com/documentation/mediation/flutter/getting-started/mrecs)
-    - [インタースティシャル](https://dash.applovin.com/documentation/mediation/unity/getting-started/interstitials)
-    - [リワード](https://dash.applovin.com/documentation/mediation/flutter/getting-started/rewarded-ads)
+    - [バナー／レクタングル](https://support.axon.ai/en/max/flutter/ad-formats/banner-and-mrec-ads)
+    - [インタースティシャル](https://support.axon.ai/en/max/flutter/ad-formats/interstitial-ads)
+    - [リワード](https://support.axon.ai/en/max/flutter/ad-formats/rewarded-ads)
 
-- [GDPR、CCPAの設定](https://dash.applovin.com/documentation/mediation/flutter/getting-started/privacy)<br>※GDPR、CCPAの施行により対象国エンドユーザーの個人データ取り扱いについて、ユーザーから同意を取って頂く必要が御座います。
+- [GDPR、CCPAの設定](https://support.axon.ai/en/max/flutter/overview/privacy)<br>※GDPR、CCPAの施行により対象国エンドユーザーの個人データ取り扱いについて、ユーザーから同意を取って頂く必要が御座います。
 
 ## 配信先ネットワークプライバシーポリシー
 
