@@ -48,6 +48,10 @@ https://www.mintegral.com/en/privacy#:~:text=3.%20Information%20We%20May%20Colle
 
 https://www.moloco.com/privacy-policy
 
+## Ogury
+
+https://privacy.ogury.com/
+
 ## Pangle
 
 https://www.pangleglobal.com/jp/integration/app-privacy-details-gp
