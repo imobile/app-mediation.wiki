@@ -1,7 +1,7 @@
 # AdMob導入マニュアル(Android)
 
 **※本ドキュメントは、アイモバイルにAdMobの運用・管理を任せていただく際のマニュアルになります。**
-**ご自身で運用・管理される場合は、 [AdMobの公式ヘルプページ](https://developers.google.com/admob/android/mediation/imobile?hl=ja) を参照してください。
+**ご自身で運用・管理される場合は、 [AdMobの公式ヘルプページ](https://developers.google.com/admob/android/mediation/imobile?hl=ja) を参照してください。**
 
 ## 広告SDK導入
 
