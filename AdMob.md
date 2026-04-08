@@ -1,11 +1,11 @@
 # AdMob導入マニュアル
 
 **本ドキュメントは、アイモバイルにAdMobの運用・管理を任せていただく際のマニュアルになります。**
-**ご自身で運用・管理される場合は、Googleの公式ヘルプページを参照してください。**
+**ご自身で運用・管理される場合は、AdMobの公式ヘルプページを参照してください。**
 
-## App-ads.txt
+## app-ads.txtの設置
 
-ストアに掲載している開発元のサイトに[App-ads.txt](https://github.com/imobile/app-mediation/wiki/App_ads_txt)を設置してください。
+ストアに掲載している開発元のサイトに[app-ads.txt](https://github.com/imobile/app-mediation/wiki/App_ads_txt)を設置してください。
 
 ## 実装マニュアル
 
@@ -20,6 +20,6 @@
 
 ## プライバシー設定
 
-※GDPR、CCPAの施行により、対象国エンドユーザーの個人データ取り扱いについてユーザーから同意を取っていただく必要がございます。
+※GDPR、CCPAの施行により、対象国エンドユーザーの個人データ取り扱いについて、ユーザーから同意を取っていただく必要がございます。
 
 [GDPRとCCPAの設定](https://support.google.com/admob/answer/10107561?hl=ja&ref_topic=10078980)
