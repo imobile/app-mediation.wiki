@@ -1,58 +1,61 @@
 # 配信先ネットワークプライバシーポリシー
 
-## AppLovin
+## i-mobile / maio
 
-https://www.applovin.com/privacy-jp/
+https://www.i-mobile.co.jp/privacy.html
 
 ## Google
 
 https://policies.google.com/privacy?hl=ja
 
-## Pangle
+## AppLovin
 
-https://www.pangleglobal.com/privacy/enduser-en
+https://legal.applovin.com/privacy/
 
-## Unity Ads
+## BIGO Ads
 
-https://unity3d.com/legal/privacy-policy
+https://bigoads.com/privacy
 
-## i-mobile / maio
+## DT Exchange
 
-https://www.i-mobile.co.jp/privacy.html
-
-## ironSource
-
-https://developers.is.com/ironsource-mobile/air/ironsource-mobile-privacy-policy/
-
-## Amazon
-
-https://www.amazon.com/gp/help/customer/display.html/ref=footer_privacy?ie=UTF8&nodeId=468496
+https://www.digitalturbine.com/legal/dt-clients-privacy-policy
 
 ## InMobi
 
 https://www.inmobi.com/privacy-policy
 
-## Moloco
+## ironSource
 
-https://www.moloco.com/ja/privacy-policy
+https://developers.is.com/ironsource-mobile/air/ironsource-mobile-privacy-policy/
 
 ## Liftoff
 
 https://liftoff.io/ja/privacy-policy/
 
+## LINE
+
+https://www.lycorp.co.jp/ja/company/privacypolicy/
+
 ## Mintegral
 
 https://www.mintegral.com/jp/privacy
+
+## Moloco
+
+https://www.moloco.com/ja/privacy-policy
+
+## Ogury
+
+https://privacy.ogury.com/
+
+## Pangle
+
+https://www.pangleglobal.com/privacy/enduser-en
 
 ## Pubmatic
 
 https://pubmatic.co.jp/legal/privacy-policy-jp/
 
-## LINE
+## Unity Ads
 
-- https://www.linebiz.com/jp-en/terms-and-policies/line-ads-network/sdk-license/
-- https://www.lycbiz.com/jp/terms-and-policies/line-ads-network/
-
-## DT Exchange
-
-https://www.digitalturbine.com/legal/dt-clients-privacy-policy
+https://unity3d.com/legal/privacy-policy
