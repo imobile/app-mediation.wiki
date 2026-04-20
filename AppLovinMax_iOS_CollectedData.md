@@ -1,47 +1,5 @@
-# SDK収集データ一覧
+本ページに掲載されていた情報は別のページに移転しました。
 
-2020年12月8日以降、AppStoreで新規アプリのリリース、既存アプリのアップデート時に、アプリが利用するSDKが収集しているデータをApp Store Connectに記載する必要があります。
+最新の情報掲載は新しいURLへ移行いたしましたので、今後は下記リンクよりご確認ください。
 
-https://developer.apple.com/app-store/app-privacy-details/
-
-弊社が提供しているネットワークSDKで収集しているデータについては以下をご参照ください。 **※2020年12月1日時点の情報になります。**
-
-## AppLovin
-
-https://www.applovin.com/privacy-jp/
-
-収集データについては「情報の収集および使用」に記載があります。
-
-## maio
-
-https://github.com/imobile-maio/maio-iOS-SDK#%E5%8F%8E%E9%9B%86%E3%81%97%E3%81%A6%E3%81%84%E3%82%8B%E3%83%87%E3%83%BC%E3%82%BF%E3%81%AB%E3%81%A4%E3%81%84%E3%81%A6
-
-## Google Ad Manager(Adx)
-
-https://developers.google.com/ad-manager/mobile-ads-sdk/ios/data-disclosure
-
-## AdMob
-
-https://developers.google.com/admob/ios/data-disclosure?hl=ja
-
-## nend
-
-https://github.com/fan-ADN/nendSDK-iOS/wiki/nendSDK-%E3%83%87%E3%83%BC%E3%82%BF%E5%8F%8E%E9%9B%86%E9%A0%85%E7%9B%AE
-
-## Unity
-
-https://unityads.unity3d.com/help/ios/apple-privacy-survey
-
-## Pangle
-
-https://www.pangleglobal.com/jp/help/doc/5fc6facf1ee5c2001d3f1143
-
-## ironSource
-
-https://developers.ironsrc.com/ironsource-mobile/unity/apples-privacy-questionnaire-answers-ironsource/
-
-## InMobi
-
-https://www.inmobi.com/privacy-policy
-
-※ "4. WHAT PERSONAL INFORMATION DO WE COLLECT?" に記載があります。
+https://github.com/imobile/app-mediation/wiki/iOS_CollectedData
