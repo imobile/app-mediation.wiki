@@ -91,7 +91,7 @@ zmaticoo.com, 5135655, RESELLER
 
 ## BIGO Ads
 
-[BIGO-Ads.txt](https://github.com/user-attachments/files/26560089/BIGO-Ads.txt)
+パブリッシャー毎に異なります。営業担当に確認ください。
 
 ## DT Exchange
 
